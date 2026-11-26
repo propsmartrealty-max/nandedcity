@@ -2,6 +2,8 @@ import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '../components/Breadcrumbs';
+import ResaleInventoryBoard from '../components/ResaleInventoryBoard';
+import { RESALE_INVENTORY } from '@/data/resaleInventory';
 import { SITE_CONFIG } from '@/config/site';
 
 export const metadata: Metadata = {
@@ -93,11 +95,32 @@ export default function ResaleRentalGuidePage() {
     ]
   };
 
+  const resaleListingsSchema: any = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Verified Resale & Ready Possession Flats in Nanded City Pune",
+    "description": "Live directory of verified 1, 2, 2.5, 3 BHK resale apartments and NA bungalow plots in Nanded City Township Pune with Full OC and clear Society NOCs.",
+    "numberOfItems": RESALE_INVENTORY.length,
+    "itemListElement": RESALE_INVENTORY.map((item, idx) => ({
+      "@type": "ListItem",
+      "position": idx + 1,
+      "item": {
+        "@type": "RealEstateListing",
+        "name": `${item.cluster} - ${item.bhk} (${item.carpetArea})`,
+        "description": `${item.bhk} verified resale property in ${item.cluster}, Nanded City Township, Sinhagad Road Pune. ${item.floor}, ${item.facing}. Price: ${item.price}. Maintenance: ${item.maintenancePerMonth}.`,
+        "price": item.priceNumeric,
+        "priceCurrency": "INR",
+        "datePosted": item.postedDate,
+        "url": `${SITE_CONFIG.baseUrl}/cluster/${item.clusterSlug}/`
+      }
+    }))
+  };
+
   return (
     <div style={{ backgroundColor: '#fff', minHeight: '100vh' }}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([faqSchema, resaleListingsSchema]) }}
       />
 
       {/* Hero Header */}
@@ -126,11 +149,14 @@ export default function ResaleRentalGuidePage() {
               Nanded City Resale & Rental Intelligence Guide 2026
             </h1>
             <p style={{ fontSize: '1.15rem', color: 'rgba(255,255,255,0.75)', lineHeight: '1.7', marginBottom: '32px' }}>
-              The definitive market handbook for buyers, sellers, and landlords in Nanded City Township. Explore current rental yields, ready-possession resale price trends, maintenance tariffs, and society transfer protocols.
+              The definitive market handbook for buyers, sellers, and landlords in Nanded City Township. Explore verified resale inventory, current rental yields, maintenance tariffs, and society transfer protocols.
             </p>
           </div>
         </div>
       </section>
+
+      {/* Live Verified Resale & Rental Inventory Board */}
+      <ResaleInventoryBoard />
 
       {/* Rental Rate Card Section */}
       <section style={{ padding: '80px 0', backgroundColor: '#f8fafc' }}>

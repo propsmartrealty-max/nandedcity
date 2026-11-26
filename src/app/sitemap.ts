@@ -136,7 +136,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/resale-rental-guide/`,
       lastModified: currentDate,
       changeFrequency: 'daily',
-      priority: 0.90,
+      priority: 0.95,
     },
     {
       url: `${baseUrl}/contact/`,

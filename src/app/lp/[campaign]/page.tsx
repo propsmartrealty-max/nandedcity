@@ -2,6 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import EnquiryForm from '../../components/EnquiryForm';
+import ResaleInventoryBoard from '../../components/ResaleInventoryBoard';
 import { clusters } from '../../../data/clusters';
 import ScrollReveal from '../../components/ScrollReveal';
 
@@ -232,6 +233,11 @@ export default async function LandingPage({ params }: { params: Promise<Campaign
           </div>
         </div>
       </section>
+
+      {/* Verified Resale & Ready Inventory Feed for Resale/Ready Landers */}
+      {(resolvedParams.campaign === 'resale-flats' || resolvedParams.campaign === 'ready-to-move') && (
+        <ResaleInventoryBoard />
+      )}
 
       {/* Mini Stripped Footer with Authorization Disclaimer */}
       <footer style={{ padding: '60px 40px', backgroundColor: '#fff', borderTop: '1px solid #e2e8f0' }}>

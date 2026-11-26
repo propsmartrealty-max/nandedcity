@@ -383,6 +383,7 @@ export default function Home() {
             <nav aria-label="Page Quick Links" style={{ marginTop: '20px', paddingTop: '16px', borderTop: '1px solid #e2e8f0', display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center' }}>
               <span style={{ fontSize: '0.78rem', fontWeight: '700', textTransform: 'uppercase', color: '#64748b', letterSpacing: '1px' }}>Quick Jump:</span>
               <a href="#price-list" style={{ fontSize: '0.82rem', fontWeight: '700', color: '#0f172a', backgroundColor: '#fff', border: '1px solid #cbd5e1', padding: '10px 16px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', borderRadius: '8px', textDecoration: 'none' }}>📊 2026 Price List</a>
+              <a href="/resale-rental-guide/#verified-resale-inventory" style={{ fontSize: '0.82rem', fontWeight: '700', color: '#0f172a', backgroundColor: '#fff', border: '1px solid #cbd5e1', padding: '10px 16px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', borderRadius: '8px', textDecoration: 'none' }}>🔄 Verified Resale Flats</a>
               <a href="#ongoing" style={{ fontSize: '0.82rem', fontWeight: '700', color: '#0f172a', backgroundColor: '#fff', border: '1px solid #cbd5e1', padding: '10px 16px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', borderRadius: '8px', textDecoration: 'none' }}>🏢 All 20 Clusters</a>
               <a href="/master-plan/" style={{ fontSize: '0.82rem', fontWeight: '700', color: '#0f172a', backgroundColor: '#fff', border: '1px solid #cbd5e1', padding: '10px 16px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', borderRadius: '8px', textDecoration: 'none' }}>🗺️ 700-Acre Master Plan</a>
               <a href="/floor-plans/" style={{ fontSize: '0.82rem', fontWeight: '700', color: '#0f172a', backgroundColor: '#fff', border: '1px solid #cbd5e1', padding: '10px 16px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', borderRadius: '8px', textDecoration: 'none' }}>📐 Floor Plans</a>
@@ -500,6 +501,25 @@ export default function Home() {
               }}
             >
               <span>Explore 700-Acre Township Infrastructure (WTP, STP, MSEB, Schools)</span>
+              <span>→</span>
+            </Link>
+            <Link
+              href="/resale-rental-guide/#verified-resale-inventory"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                backgroundColor: 'var(--primary-green)',
+                color: '#ffffff',
+                padding: '12px 28px',
+                borderRadius: '100px',
+                fontWeight: '700',
+                fontSize: '0.9rem',
+                textDecoration: 'none',
+                boxShadow: '0 4px 12px rgba(16, 185, 129, 0.2)'
+              }}
+            >
+              <span>Explore Verified Resale Flats & OC Inventory (14 Units)</span>
               <span>→</span>
             </Link>
             <Link
