@@ -70,18 +70,6 @@ export async function onRequest(context: MiddlewareContext): Promise<Response> {
   const url = new URL(request.url);
   const isBot = isSearchBot(userAgent);
 
-  // 1. Apex to www Canonical Normalization
-  if (url.hostname === 'nanded-city.in') {
-    url.hostname = 'www.nanded-city.in';
-    return Response.redirect(url.toString(), 301);
-  }
-
-  // 2. Prevent All Traffic & Crawlers from Indexing pages.dev Staging Domain
-  if (url.hostname.endsWith('.pages.dev')) {
-    url.hostname = 'www.nanded-city.in';
-    return Response.redirect(url.toString(), 301);
-  }
-
   const path = url.pathname;
   const isApiRoute = path.startsWith('/api/');
   const isStaticAsset = path.startsWith('/_next/') || path.startsWith('/assets/') || path.startsWith('/qrs/') || path.startsWith('/images/') || path.startsWith('/opengraph-image') || path.startsWith('/twitter-image') || path.startsWith('/icon') || path.startsWith('/apple-icon') || path.startsWith('/favicon') || path.startsWith('/.well-known/');
@@ -110,22 +98,55 @@ export async function onRequest(context: MiddlewareContext): Promise<Response> {
     });
   }
 
-  // Skip middleware processing for API and static assets
+  // Skip redirect normalization for API and static assets
   if (isApiRoute || isStaticAsset) {
     return next();
   }
 
-  // 3. Edge 301 redirect for uppercase paths to prevent duplicate content penalties
-  if (path !== path.toLowerCase()) {
-    url.pathname = path.toLowerCase();
-    return Response.redirect(url.toString(), 301);
+  // Single-Hop Canonical Normalization (Domain + Protocol + Lowercase + Trailing Slash)
+  let shouldRedirect = false;
+
+  // 1. Force HTTPS
+  if (url.protocol !== 'https:' && !url.hostname.includes('localhost') && !url.hostname.includes('127.0.0.1')) {
+    url.protocol = 'https:';
+    shouldRedirect = true;
+  }
+
+  // 2. Apex to www Normalization & Staging Domain Shielding
+  if (url.hostname === 'nanded-city.in' || url.hostname.endsWith('.pages.dev')) {
+    url.hostname = 'www.nanded-city.in';
+    shouldRedirect = true;
+  }
+
+  // 3. Lowercase path normalization (prevent duplicate content penalties)
+  if (url.pathname !== url.pathname.toLowerCase()) {
+    url.pathname = url.pathname.toLowerCase();
+    shouldRedirect = true;
   }
 
   // 4. Trailing slash normalization for HTML routes (Next.js static export alignment)
-  const hasFileExtension = path.split('/').pop()?.includes('.');
-  if (!hasFileExtension && !path.endsWith('/')) {
-    url.pathname = `${path}/`;
+  const hasFileExtension = url.pathname.split('/').pop()?.includes('.');
+  if (!hasFileExtension && !url.pathname.endsWith('/')) {
+    url.pathname = `${url.pathname}/`;
+    shouldRedirect = true;
+  }
+
+  // If any normalization occurred, return a SINGLE 301 Moved Permanently redirect
+  if (shouldRedirect) {
     return Response.redirect(url.toString(), 301);
+  }
+
+  // Sovereign Vault Security Shield (Block indexing at Edge Worker level)
+  if (url.pathname.startsWith('/sovereign-vault')) {
+    const res = await next();
+    const newHeaders = new Headers(res.headers);
+    newHeaders.set('X-Robots-Tag', 'noindex, nofollow, noarchive');
+    newHeaders.set('Cache-Control', 'private, no-cache, no-store, must-revalidate');
+    return new Response(res.body, {
+      status: res.status,
+      statusText: res.statusText,
+      headers: newHeaders
+    });
   }
 
   // Direct origin static pass-through (avoids worker stream buffering & 504 Gateway Timeouts)
