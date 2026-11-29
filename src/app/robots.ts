@@ -35,7 +35,7 @@ export default function robots(): MetadataRoute.Robots {
           '/legal-compliance/',
           '/contact/',
         ],
-        disallow: ['/admin', '/private', '/api/'],
+        disallow: ['/admin/', '/private/', '/api/', '/sovereign-vault/', '/sovereign-vault'],
       },
       {
         userAgent: [
@@ -86,7 +86,7 @@ export default function robots(): MetadataRoute.Robots {
           '/llms.txt',
           '/llms-full.txt',
         ],
-        disallow: ['/admin', '/private', '/api/'],
+        disallow: ['/admin/', '/private/', '/api/', '/sovereign-vault/', '/sovereign-vault'],
       },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,

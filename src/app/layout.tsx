@@ -35,13 +35,6 @@ export const metadata: Metadata = {
   description: SITE_CONFIG.description,
   keywords: SITE_CONFIG.seo.primaryKeywords,
   metadataBase: new URL(SITE_CONFIG.baseUrl),
-  alternates: {
-    canonical: `${SITE_CONFIG.baseUrl}/`,
-    languages: {
-      'en-IN': `${SITE_CONFIG.baseUrl}/`,
-      'mr-IN': `${SITE_CONFIG.baseUrl}/mr/`,
-    },
-  },
   verification: {
     google: [
       "EO-ezSz-FlhAk-eKdIWOB9xTRFXojS-rHXyMVZPAyQs",

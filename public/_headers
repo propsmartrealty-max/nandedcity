@@ -11,6 +11,15 @@
   Cross-Origin-Resource-Policy: cross-origin
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com https://static.cloudflareinsights.com https://*.cloudflareinsights.com https://*.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; frame-src 'self' https://www.google.com https://maps.google.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://api.resend.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.cloudflare.com;
 
+# Sovereign Vault (Private Admin Portal - Block from Search Engines)
+/sovereign-vault
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: private, no-cache, no-store, must-revalidate
+
+/sovereign-vault/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: private, no-cache, no-store, must-revalidate
+
 # Cache-Control for Cluster Pages (High Edge Freshness)
 /cluster/*
   Cache-Control: public, max-age=1800, s-maxage=86400, stale-while-revalidate=604800

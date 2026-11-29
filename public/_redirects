@@ -1,6 +1,41 @@
-# Cloudflare Pages 301 Redirects
+# Cloudflare Pages 301 Permanent Redirects to Canonical Trailing Slash URLs
+/projects /projects/ 301
+/infrastructure /infrastructure/ 301
+/master-plan /master-plan/ 301
+/floor-plans /floor-plans/ 301
+/compare /compare/ 301
+/connectivity /connectivity/ 301
+/township-directory /township-directory/ 301
+/brochures /brochures/ 301
+/emi-calculator /emi-calculator/ 301
+/resale-rental-guide /resale-rental-guide/ 301
+/contact /contact/ 301
+/blog /blog/ 301
+/faq /faq/ 301
+/mr /mr/ 301
+/about-us /about-us/ 301
+/legal-compliance /legal-compliance/ 301
+/privacy-policy /privacy-policy/ 301
+/terms /terms/ 301
+
+# Campaign & Landing Pages
 /lp/2-bhk-flats /lp/2-bhk-flats/ 301
 /lp/3-bhk-luxury /lp/3-bhk-luxury/ 301
 /lp/na-bungalow-plots /lp/na-bungalow-plots/ 301
+/lp/resale-flats /lp/resale-flats/ 301
+/lp/ready-to-move /lp/ready-to-move/ 301
+/lp/luxury-apartments /lp/luxury-apartments/ 301
+/lp/budget-flats /lp/budget-flats/ 301
+
+# Marathi Local Pages
 /mr/2-bhk-flats /mr/2-bhk-flats/ 301
+/mr/3-bhk-flats /mr/3-bhk-flats/ 301
 /mr/bungalow-plots /mr/bungalow-plots/ 301
+/mr/sinhgad-road /mr/sinhgad-road/ 301
+/mr/resale-flats /mr/resale-flats/ 301
+/mr/saajgiri /mr/saajgiri/ 301
+/mr/harmony /mr/harmony/ 301
+/mr/bageshree /mr/bageshree/ 301
+/mr/asawari /mr/asawari/ 301
+/mr/melody-plots /mr/melody-plots/ 301
+/mr/pancham /mr/pancham/ 301

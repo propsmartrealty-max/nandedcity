@@ -10,12 +10,6 @@ export const metadata: Metadata = {
     locale: "mr_IN",
     type: "website",
   },
-  alternates: {
-    canonical: 'https://www.nanded-city.in/mr/',
-    languages: {
-      'mr-IN': 'https://www.nanded-city.in/mr/',
-    },
-  },
 };
 
 export default function MarathiLayout({ children }: { children: React.ReactNode }) {
