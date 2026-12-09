@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description: SITE_CONFIG.description,
-  keywords: SITE_CONFIG.seo.primaryKeywords,
   metadataBase: new URL(SITE_CONFIG.baseUrl),
   verification: {
     google: [
@@ -46,8 +45,6 @@ export const metadata: Metadata = {
       'geo.placename': 'Nanded City, Sinhagad Road, Pune',
       'geo.position': '18.4612;73.8015',
       'ICBM': '18.4612, 73.8015',
-      'distribution': 'Global',
-      'coverage': 'Worldwide',
     },
   },
   twitter: {
@@ -204,10 +201,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationSchema, websiteSchema]) }}
         />
-        <link rel="preload" as="image" href="/hero-banner-mobile.webp" media="(max-width: 768px)" type="image/webp" fetchPriority="high" />
-        <link rel="preload" as="image" href="/hero-banner.webp" media="(min-width: 769px)" type="image/webp" fetchPriority="high" />
+        <link rel="preconnect" href="https://nandedcitypune.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
-        <link rel="dns-prefetch" href="https://www.nanded-city.in" />
         <link rel="manifest" href="/manifest.json" />
       </head>
       <body className={`${outfit.className} ${outfit.variable}`}>
@@ -307,7 +302,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     ))}
                   </ul>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'rgba(255,255,255,0.03)', padding: '10px', borderRadius: '10px', border: '1px solid rgba(255,255,255,0.06)' }}>
-                    <Image src="https://www.nanded-city.in/aalaap/assets/img/img-aalaap-qr-code.png" alt="MahaRERA QR Code" width={48} height={48} style={{ background: '#fff', padding: '2px', borderRadius: '4px' }} />
+                    <Image src="/qrs/aalaap-1-qr.png" alt="MahaRERA QR Code" width={48} height={48} style={{ background: '#fff', padding: '2px', borderRadius: '4px' }} />
                     <div>
                       <div style={{ color: '#fff', fontSize: '0.75rem', fontWeight: '600' }}>Official Verification</div>
                       <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-gold)', fontSize: '0.75rem' }}>maharera.maharashtra.gov.in</a>
@@ -348,9 +343,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               {/* Divider */}
               <div style={{ height: '1px', backgroundColor: 'rgba(255,255,255,0.06)', marginBottom: '32px' }} />
 
-              {/* Highly Hardened Strategy Disclaimer */}
-              <p style={{ color: 'rgba(255,255,255,0.25)', fontSize: '0.72rem', lineHeight: '1.7', marginBottom: '16px' }}>
-                The definitive Nanded City Township Pune Residential Platform across 700 Acres. Explore premium 2 BHK, 2.5 BHK, 3 BHK, 3.5 BHK, and 4.5 BHK luxury flats and branded NA bungalow plots near Sinhagad Road Pune. All residential clusters — including Asawari, Sargam, and Saajgiri — are MahaRERA compliant. Located near Nanded City Public School, Destination Centre, and Khadakwasla, Nanded City Township, Sinhagad Road, Pune – 411041.
+              {/* Township Overview Disclaimer */}
+              <p style={{ color: 'rgba(255,255,255,0.65)', fontSize: '0.78rem', lineHeight: '1.7', marginBottom: '16px' }}>
+                Nanded City Township Pune — 700-Acre Integrated Residential Township on Sinhagad Road, Pune – 411041. All active residential clusters are MahaRERA compliant.
               </p>
 
               <div style={{ backgroundColor: 'rgba(255,255,255,0.03)', padding: '20px', borderRadius: '12px', border: '1px solid rgba(255,255,255,0.05)', marginBottom: '32px' }}>

@@ -813,7 +813,7 @@ export default function Home() {
               <ReraQrCode 
                 reraUrl="https://maharera.maharashtra.gov.in/" 
                 reraNumber="MahaRERA Registered Projects" 
-                qrImage="https://nandedcitypune.com/aalaap/assets/img/img-aalaap-qr-code.png" 
+                qrImage="/qrs/aalaap-1-qr.png" 
               />
             </div>
             <p style={{ color: 'rgba(255,255,255,0.8)', marginBottom: '32px' }}>
