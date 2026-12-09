@@ -37,10 +37,19 @@ export async function generateMetadata({ params }: { params: Promise<ClusterPara
     `MahaRERA ${cluster.rera}`
   ].join(', ');
 
+  const reciprocalMrMap: Record<string, string> = {
+    saajgiri: `${SITE_CONFIG.baseUrl}/mr/saajgiri/`,
+    harmony: `${SITE_CONFIG.baseUrl}/mr/harmony/`,
+    bageshree: `${SITE_CONFIG.baseUrl}/mr/bageshree/`,
+    asawari: `${SITE_CONFIG.baseUrl}/mr/asawari/`,
+    pancham: `${SITE_CONFIG.baseUrl}/mr/pancham/`,
+    'melody-1': `${SITE_CONFIG.baseUrl}/mr/melody-plots/`,
+  };
+  const mrUrl = reciprocalMrMap[cluster.id];
+
   return {
     title: `${cluster.name} – ${cluster.bhk} in Nanded City Pune | MahaRERA ${cluster.rera}`,
     description: `${cluster.description} Explore ${cluster.bhk} luxury residences in ${cluster.name} across the 700-acre Nanded City Township, Sinhagad Road Pune. Starting at ${cluster.price}. Official MahaRERA: ${cluster.rera}.`,
-    keywords: naturalKeywords,
     openGraph: {
       title: `${cluster.name} | ${SITE_CONFIG.name}`,
       description: cluster.description,
@@ -49,6 +58,15 @@ export async function generateMetadata({ params }: { params: Promise<ClusterPara
     },
     alternates: {
       canonical: `${SITE_CONFIG.baseUrl}/cluster/${cluster.id}/`,
+      ...(mrUrl
+        ? {
+            languages: {
+              'en-IN': `${SITE_CONFIG.baseUrl}/cluster/${cluster.id}/`,
+              'mr-IN': mrUrl,
+              'x-default': `${SITE_CONFIG.baseUrl}/cluster/${cluster.id}/`,
+            },
+          }
+        : {}),
     },
   };
 }

@@ -49,27 +49,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: m.priority,
   }));
 
-  const lpUrls = [
-    { slug: '2-bhk-flats', priority: 0.90 },
-    { slug: '3-bhk-luxury', priority: 0.90 },
-    { slug: 'na-bungalow-plots', priority: 0.90 },
-    { slug: 'resale-flats', priority: 0.90 },
-    { slug: 'ready-to-move', priority: 0.90 },
-    { slug: 'luxury-apartments', priority: 0.90 },
-    { slug: 'budget-flats', priority: 0.90 },
-  ].map((l) => ({
-    url: `${baseUrl}/lp/${l.slug}/`,
-    lastModified: currentDate,
-    changeFrequency: 'daily' as const,
-    priority: l.priority,
-  }));
-
-  const nearUrls = require('../data/locations').locations.map((loc: any) => ({
-    url: `${baseUrl}/near/${loc.slug}/`,
-    lastModified: currentDate,
-    changeFrequency: 'weekly' as const,
-    priority: 0.80,
-  }));
+  const nearUrls = require('../data/locations').locations
+    .filter((loc: any) => loc.slug !== 'sinhagad-road')
+    .map((loc: any) => ({
+      url: `${baseUrl}/near/${loc.slug}/`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.75,
+    }));
 
   return [
     {
@@ -189,7 +176,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...clusterUrls,
     ...blogUrls,
     ...mrUrls,
-    ...lpUrls,
     ...nearUrls,
   ];
 }

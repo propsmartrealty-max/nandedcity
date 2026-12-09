@@ -173,14 +173,16 @@ export async function generateMetadata({ params }: { params: Promise<MarathiPara
   const data = mrData[resolvedParams.slug];
   if (!data) return { title: 'नांदेड सिटी पुणे' };
 
-  let enUrl = 'https://www.nanded-city.in/lp/2-bhk-flats/';
-  if (['saajgiri', 'harmony', 'bageshree', 'asawari', 'pancham'].includes(resolvedParams.slug)) {
-    enUrl = `https://www.nanded-city.in/cluster/${resolvedParams.slug}/`;
-  } else if (resolvedParams.slug === 'melody-plots' || resolvedParams.slug === 'bungalow-plots') {
-    enUrl = 'https://www.nanded-city.in/cluster/melody-1/';
-  } else if (resolvedParams.slug === '3-bhk-flats') {
-    enUrl = 'https://www.nanded-city.in/lp/3-bhk-luxury/';
-  }
+  const reciprocalEnMap: Record<string, string> = {
+    saajgiri: 'https://www.nanded-city.in/cluster/saajgiri/',
+    harmony: 'https://www.nanded-city.in/cluster/harmony/',
+    bageshree: 'https://www.nanded-city.in/cluster/bageshree/',
+    asawari: 'https://www.nanded-city.in/cluster/asawari/',
+    pancham: 'https://www.nanded-city.in/cluster/pancham/',
+    'melody-plots': 'https://www.nanded-city.in/cluster/melody-1/',
+    'resale-flats': 'https://www.nanded-city.in/resale-rental-guide/',
+  };
+  const enUrl = reciprocalEnMap[resolvedParams.slug];
 
   return {
     title: `${data.title} | Nanded City Pune`,
@@ -189,8 +191,7 @@ export async function generateMetadata({ params }: { params: Promise<MarathiPara
       canonical: `https://www.nanded-city.in/mr/${resolvedParams.slug}/`,
       languages: {
         'mr-IN': `https://www.nanded-city.in/mr/${resolvedParams.slug}/`,
-        'en-IN': enUrl,
-        'x-default': enUrl,
+        ...(enUrl ? { 'en-IN': enUrl, 'x-default': enUrl } : {}),
       }
     },
     openGraph: {

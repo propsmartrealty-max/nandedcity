@@ -9,9 +9,13 @@ import { SITE_CONFIG } from '@/config/site';
 export const metadata: Metadata = {
   title: 'Nanded City Resale & Rental Guide 2026 | Rate Card, Society NOC & Yields',
   description: 'Comprehensive 2026 Resale and Rental Guide for Nanded City Township Pune. Inspect 1, 2, 3 BHK rent rate cards, maintenance charges, society transfer NOC procedures, and capital growth data.',
-  keywords: 'Nanded City resale flats, Nanded City rent rates 2026, Nanded City 2 BHK rent, Nanded City maintenance charges, Nanded City society NOC, resale flats buying guide Pune, Asawari resale, Sargam rental yield',
   alternates: {
     canonical: `${SITE_CONFIG.baseUrl}/resale-rental-guide/`,
+    languages: {
+      'en-IN': `${SITE_CONFIG.baseUrl}/resale-rental-guide/`,
+      'mr-IN': `${SITE_CONFIG.baseUrl}/mr/resale-flats/`,
+      'x-default': `${SITE_CONFIG.baseUrl}/resale-rental-guide/`,
+    },
   },
 };
 

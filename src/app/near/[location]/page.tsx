@@ -24,13 +24,17 @@ export async function generateMetadata({ params }: { params: Promise<LocationPar
   const resolvedParams = await params;
   const loc = locations.find((l) => l.slug === resolvedParams.location);
   if (!loc) return {};
-  
+
+  const isSinhagadRoad = loc.slug === 'sinhagad-road';
+
   return {
-    title: `Flats near ${loc.name} Pune | 2, 2.5, 3 BHK & Plots in Nanded City`,
-    description: `Searching for flats near ${loc.name}? Discover Nanded City Township, just ${loc.distance} (${loc.commuteTime}) away. 2, 2.5, 3 BHK luxury flats & NA plots with 24x7 water & MahaRERA.`,
-    keywords: `${loc.metaKeywords}, Flats near ${loc.name}, Real estate ${loc.name}, 2 BHK near ${loc.name}, 3 BHK near ${loc.name}, Nanded City Pune`,
+    title: `${loc.name} to Nanded City Pune (${loc.commuteTime}) | Connectivity & Commute Guide`,
+    description: `Commuting from ${loc.name} to Nanded City Township? Located ${loc.distance} (${loc.commuteTime}) away. Explore route connectivity, recommended residential clusters, and township amenities.`,
+    robots: isSinhagadRoad ? { index: false, follow: true } : { index: true, follow: true },
     alternates: {
-      canonical: `${SITE_CONFIG.baseUrl}/near/${loc.slug}/`,
+      canonical: isSinhagadRoad
+        ? `${SITE_CONFIG.baseUrl}/`
+        : `${SITE_CONFIG.baseUrl}/near/${loc.slug}/`,
     },
   };
 }
