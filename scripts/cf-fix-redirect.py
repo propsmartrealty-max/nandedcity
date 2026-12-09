@@ -96,14 +96,29 @@ def run():
     ruleset_payload = {
         "rules": [
             {
-                "expression": '(http.host eq "nanded-city.in")',
-                "description": "Single-Hop Apex to www Trailing Slash Canonical 301",
+                "expression": '(http.host eq "nanded-city.in" and not ends_with(http.request.uri.path, "/") and not http.request.uri.path contains ".")',
+                "description": "Single-Hop Apex to www + Trailing Slash Canonical 301",
                 "action": "redirect",
                 "action_parameters": {
                     "from_value": {
                         "status_code": 301,
                         "target_url": {
-                            "expression": 'concat("https://www.nanded-city.in", http.request.uri.path, (ends_with(http.request.uri.path, "/") or contains(http.request.uri.path, ".") ? "" : "/"))'
+                            "expression": 'concat("https://www.nanded-city.in", http.request.uri.path, "/")'
+                        },
+                        "preserve_query_string": True
+                    }
+                },
+                "enabled": True
+            },
+            {
+                "expression": '(http.host eq "nanded-city.in")',
+                "description": "Single-Hop Apex to www Canonical 301 (Trailing Slash / Files)",
+                "action": "redirect",
+                "action_parameters": {
+                    "from_value": {
+                        "status_code": 301,
+                        "target_url": {
+                            "expression": 'concat("https://www.nanded-city.in", http.request.uri.path)'
                         },
                         "preserve_query_string": True
                     }
