@@ -119,7 +119,7 @@ export const ECOSYSTEM_KEYWORD_TAXONOMY: KeywordCategoryGroup[] = [
       { label: "Home Loan EMI & Stamp Duty Calculator", href: "/emi-calculator/", category: "buyer-intelligence", searchIntent: "informational" },
       { label: "Multi-Cluster Comparison Tool", href: "/compare/", category: "buyer-intelligence", searchIntent: "informational" },
       { label: "Complete FAQ Handbook 2026", href: "/blog/nanded-city-pune-complete-faq-handbook-2026/", category: "buyer-intelligence", searchIntent: "informational" },
-      { label: "Schedule Priority Site Visit (PropSmart)", href: "/contact/", category: "buyer-intelligence", searchIntent: "transactional" }
+      { label: "Schedule Priority Site Visit (Nanded City Advisory)", href: "/contact/", category: "buyer-intelligence", searchIntent: "transactional" }
     ]
   },
   {

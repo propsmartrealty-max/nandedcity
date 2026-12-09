@@ -170,7 +170,7 @@ export default function ResaleInventoryBoard() {
             }}
           >
             {filteredListings.map(item => {
-              const waMessage = `Hi PropSmart Realty, I am interested in verified resale unit ${item.id} in ${item.cluster} (${item.bhk} - ${item.price}). Please share title documents and schedule inspection.`;
+              const waMessage = `Hi, I am interested in verified resale unit ${item.id} in ${item.cluster} (${item.bhk} - ${item.price}). Please share title documents and schedule inspection.`;
               const waUrl = `https://wa.me/917744009295?text=${encodeURIComponent(waMessage)}`;
 
               return (
@@ -293,7 +293,7 @@ export default function ResaleInventoryBoard() {
               </thead>
               <tbody style={{ color: '#334155' }}>
                 {filteredListings.map((item, idx) => {
-                  const waMessage = `Hi PropSmart Realty, I am interested in verified resale unit ${item.id} in ${item.cluster} (${item.bhk} - ${item.price}). Please share title documents and schedule inspection.`;
+                  const waMessage = `Hi, I am interested in verified resale unit ${item.id} in ${item.cluster} (${item.bhk} - ${item.price}). Please share title documents and schedule inspection.`;
                   const waUrl = `https://wa.me/917744009295?text=${encodeURIComponent(waMessage)}`;
 
                   return (
@@ -385,7 +385,7 @@ export default function ResaleInventoryBoard() {
           <div>
             <strong style={{ color: '#0f172a', fontSize: '0.98rem' }}>Have a property in Nanded City to Sell or Rent Out?</strong>
             <p style={{ margin: '4px 0 0', fontSize: '0.85rem', color: '#64748b' }}>
-              List with PropSmart Realty (Authorised Marketing Partner: MahaRERA A031262401295) for verified buyer matching, legal drafting, and zero-hassle society NOC clearance.
+              List with our Authorised Marketing Partner (MahaRERA: A031262401295) for verified buyer matching, legal drafting, and zero-hassle society NOC clearance.
             </p>
           </div>
           <Link

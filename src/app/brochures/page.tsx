@@ -37,7 +37,7 @@ export default function BrochuresPage() {
     "url": `${SITE_CONFIG.baseUrl}/brochures/`,
     "publisher": {
       "@type": "RealEstateAgent",
-      "name": "PropSmart Realty",
+      "name": "Nanded City Township Advisory",
       "description": "Authorised Marketing Partner: MahaRERA A031262401295"
     }
   };

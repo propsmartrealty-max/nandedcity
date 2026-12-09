@@ -6,7 +6,7 @@ import { SITE_CONFIG } from '@/config/site';
 
 export const metadata: Metadata = {
   title: "Terms of Use & Legal Disclaimer | Nanded City Township Pune",
-  description: "Terms of Use and MahaRERA authorized partner disclaimers for Nanded City Township Pune partner portal (PropSmart Realty, Authorised Marketing Partner: MahaRERA A031262401295).",
+  description: "Terms of Use and MahaRERA authorized partner disclaimers for Nanded City Township Pune partner portal (Authorised Marketing Partner: MahaRERA A031262401295).",
   alternates: {
     canonical: `${SITE_CONFIG.baseUrl}/terms/`,
   },
@@ -59,7 +59,7 @@ export default function TermsOfUse() {
               Important MahaRERA Regulatory Disclosure
             </h3>
             <p style={{ margin: 0, fontSize: '0.95rem', color: '#78350f' }}>
-              <strong>PropSmart Realty</strong> operates as an <strong>Authorised Marketing Partner: MahaRERA {SITE_CONFIG.brand.rera}</strong> for Nanded City Township Pune. This platform is an independent marketing, information, and facilitation portal. It is not the official developer website of Nanded City Development and Construction Co. Ltd.
+              <strong>Nanded City Township Advisory</strong> operates as an <strong>Authorised Marketing Partner: MahaRERA {SITE_CONFIG.brand.rera}</strong> for Nanded City Township Pune. This platform is an independent marketing, information, and facilitation portal. It is not the official developer website of Nanded City Development and Construction Co. Ltd.
             </p>
           </div>
 
@@ -80,7 +80,7 @@ export default function TermsOfUse() {
 
           <h2 style={{ fontSize: '1.6rem', color: '#0f172a', marginTop: '36px', marginBottom: '16px' }}>4. Limitation of Liability</h2>
           <p>
-            In no event shall PropSmart Realty or its representatives be held liable for any indirect, consequential, or incidental damages arising out of the use of or reliance on information presented on this platform. Users are advised to conduct due diligence and verify legal documentation with their independent legal counsel before finalizing property transactions.
+            In no event shall the Authorised Marketing Partner or its representatives be held liable for any indirect, consequential, or incidental damages arising out of the use of or reliance on information presented on this platform. Users are advised to conduct due diligence and verify legal documentation with their independent legal counsel before finalizing property transactions.
           </p>
 
           <h2 style={{ fontSize: '1.6rem', color: '#0f172a', marginTop: '36px', marginBottom: '16px' }}>5. Intellectual Property Rights</h2>

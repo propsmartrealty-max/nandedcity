@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Lead Management Vault | PropSmart Realty',
+  title: 'Lead Management Vault | Nanded City Township Pune',
   description: 'Authorized Channel Partner Internal Lead Administration Vault.',
   robots: {
     index: false,

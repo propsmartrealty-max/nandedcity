@@ -873,7 +873,7 @@ export default function InfrastructurePage() {
           overflow: 'hidden'
         }}>
           <span style={{ color: 'var(--accent-gold)', fontWeight: '700', fontSize: '0.82rem', textTransform: 'uppercase', letterSpacing: '1.5px', marginBottom: '12px', display: 'inline-block' }}>
-            Authorized Advisory • PropSmart Realty
+            Authorized Advisory • MahaRERA A031262401295
           </span>
           <h2 style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.6rem)', fontWeight: '800', color: '#ffffff', marginBottom: '16px' }}>
             Experience Nanded City&apos;s Infrastructure in Person

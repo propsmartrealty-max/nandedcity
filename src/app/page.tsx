@@ -27,7 +27,7 @@ import { SITE_CONFIG } from '../config/site';
 
 export const metadata: Metadata = {
   title: "Nanded City Pune – 700-Acre Township | 2, 3 BHK Flats, Plots & Price 2026",
-  description: "Explore Nanded City Township on Sinhagad Road Pune. Verified 2026 prices, floor plans, resale flats, 2, 3, 4.5 BHK luxury homes, NA bungalow plots, ICSE schools & captive infrastructure. Authorised Partner: PropSmart Realty (MahaRERA: A031262401295).",
+  description: "Explore Nanded City Township on Sinhagad Road Pune. Verified 2026 prices, floor plans, resale flats, 2, 3, 4.5 BHK luxury homes, NA bungalow plots, ICSE schools & captive infrastructure. Authorised Marketing Partner (MahaRERA: A031262401295).",
   keywords: SITE_CONFIG.seo.primaryKeywords,
   alternates: {
     canonical: `${SITE_CONFIG.baseUrl}/`,
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Nanded City Pune – 700-Acre Township | 2, 3 BHK Flats, Plots & Price 2026",
-    description: "Explore Nanded City Township on Sinhagad Road Pune. Verified 2026 prices, floor plans, resale flats, 2, 3, 4.5 BHK homes & NA bungalow plots. Authorised Partner: PropSmart Realty (MahaRERA: A031262401295).",
+    description: "Explore Nanded City Township on Sinhagad Road Pune. Verified 2026 prices, floor plans, resale flats, 2, 3, 4.5 BHK homes & NA bungalow plots. Authorised Marketing Partner (MahaRERA: A031262401295).",
     url: `${SITE_CONFIG.baseUrl}/`,
     siteName: "Nanded City Township Pune",
     images: [
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Nanded City Pune – 700-Acre Township | 2, 3 BHK Flats, Plots & Price 2026",
-    description: "Explore Nanded City Township on Sinhagad Road Pune. Verified 2026 prices, floor plans, resale flats, 2, 3, 4.5 BHK homes & NA bungalow plots. Authorised Partner: PropSmart Realty (MahaRERA: A031262401295).",
+    description: "Explore Nanded City Township on Sinhagad Road Pune. Verified 2026 prices, floor plans, resale flats, 2, 3, 4.5 BHK homes & NA bungalow plots. Authorised Marketing Partner (MahaRERA: A031262401295).",
   },
 };
 
@@ -124,7 +124,7 @@ export default function Home() {
       "@context": "https://schema.org",
       "@type": "RealEstateAgent",
       "@id": `${SITE_CONFIG.baseUrl}/#authorized-agent`,
-      "name": "PropSmart Realty",
+      "name": SITE_CONFIG.brand.organizationName,
       "alternateName": "Authorised Marketing Partner: Nanded City Pune (MahaRERA A031262401295)",
       "url": `${SITE_CONFIG.baseUrl}/`,
       "telephone": SITE_CONFIG.contact.phoneNumeric,

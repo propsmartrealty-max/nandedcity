@@ -5,8 +5,7 @@ export const SITE_CONFIG = {
   contact: {
     phone: "+91 7744009295",
     phoneNumeric: "7744009295",
-    email: "propsmartrealty@gmail.com",
-    address: "PropSmart Realty, Authorised Marketing Partner: MahaRERA A031262401295, Nanded City Township, Sinhagad Road, Pune - 411041",
+    address: "Authorised Marketing Partner: MahaRERA A031262401295, Nanded City Township, Sinhagad Road, Pune - 411041",
     whatsapp: "https://wa.me/917744009295?text=Hi,%20I%20am%20interested%20in%20the%20project.",
     whatsappPrompt: "Chat with Sales Expert",
     location: {
@@ -19,7 +18,7 @@ export const SITE_CONFIG = {
     instagram: "https://www.instagram.com/nandedcitypune",
   },
   brand: {
-    organizationName: "PropSmart Realty",
+    organizationName: "Nanded City Township Advisory",
     developerName: "Nanded City Development & Construction Company Limited",
     partnerStatus: "Authorised Marketing Partner",
     rera: "A031262401295",

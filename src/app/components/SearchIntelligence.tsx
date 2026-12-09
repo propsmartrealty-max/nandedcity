@@ -636,7 +636,7 @@ export default function SearchIntelligence() {
             }}
           >
             <div>
-              <strong style={{ color: '#0f172a' }}>Authorised Marketing Partner: PropSmart Realty</strong>
+              <strong style={{ color: '#0f172a' }}>Authorised Marketing Partner: MahaRERA A031262401295</strong>
               <span style={{ margin: '0 8px', color: '#cbd5e1' }}>|</span>
               <span>MahaRERA: <strong>A031262401295</strong></span>
               <p style={{ margin: '4px 0 0', fontSize: '0.82rem', color: '#64748b' }}>

@@ -6,7 +6,7 @@ import { SITE_CONFIG } from '@/config/site';
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Nanded City Township Pune",
-  description: "Privacy Policy for Nanded City Township Pune partner portal (PropSmart Realty, Authorised Marketing Partner: MahaRERA A031262401295). Learn how we handle your enquiry data and privacy.",
+  description: "Privacy Policy for Nanded City Township Pune partner portal (Authorised Marketing Partner: MahaRERA A031262401295). Learn how we handle your enquiry data and privacy.",
   alternates: {
     canonical: `${SITE_CONFIG.baseUrl}/privacy-policy/`,
   },
@@ -85,7 +85,7 @@ export default function PrivacyPolicy() {
 
           <h2 style={{ fontSize: '1.6rem', color: '#0f172a', marginTop: '36px', marginBottom: '16px' }}>3. Zero Spam & Data Confidentiality</h2>
           <p>
-            We adhere to a strict <strong>Zero Third-Party Data Sharing Policy</strong>. We do not sell, rent, lease, or monetize your contact information to external marketing agencies or unrelated third parties. Your details are accessed solely by authorized PropSmart Realty property advisors.
+            We adhere to a strict <strong>Zero Third-Party Data Sharing Policy</strong>. We do not sell, rent, lease, or monetize your contact information to external marketing agencies or unrelated third parties. Your details are accessed solely by authorized Nanded City property advisors.
           </p>
 
           <h2 style={{ fontSize: '1.6rem', color: '#0f172a', marginTop: '36px', marginBottom: '16px' }}>4. Cookies & Analytics</h2>
@@ -95,7 +95,7 @@ export default function PrivacyPolicy() {
 
           <h2 style={{ fontSize: '1.6rem', color: '#0f172a', marginTop: '36px', marginBottom: '16px' }}>5. Opt-Out & Communication Preferences</h2>
           <p>
-            You have the right to unsubscribe or update your contact preferences at any time. To opt out of telephone or WhatsApp communications, reply &quot;STOP&quot; to any WhatsApp message, or email us at <a href={`mailto:${SITE_CONFIG.contact.email}`} style={{ color: 'var(--accent-gold)' }}>{SITE_CONFIG.contact.email}</a> with your phone number and request.
+            You have the right to unsubscribe or update your contact preferences at any time. To opt out of telephone or WhatsApp communications, reply &quot;STOP&quot; to any WhatsApp message, or contact us at <a href={`tel:${SITE_CONFIG.contact.phoneNumeric}`} style={{ color: 'var(--accent-gold)' }}>{SITE_CONFIG.contact.phone}</a> or via our <Link href="/contact/" style={{ color: 'var(--accent-gold)' }}>Contact Page</Link> with your phone number and request.
           </p>
 
           <h2 style={{ fontSize: '1.6rem', color: '#0f172a', marginTop: '36px', marginBottom: '16px' }}>6. Contact the Grievance Officer</h2>
