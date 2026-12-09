@@ -18,8 +18,8 @@ export const clusters: Cluster[] = [
     units: "Exclusive Plotted Development",
     description: "Melody Villa Lifestyle Plots in Nanded City — the flagship gated community for build-your-own-villa dreams. Secure a luxury plot in a premium bungalow community.",
     highlights: ["Independent House Plots", "Villa Lifestyle Plots", "Gated Community Plots Sinhagad Road", "Residential land with High ROI"],
-    image: "https://nandedcitypune.com/melody/assets/img/Melody%20Big%20League%20Living_Home.webp",
-    heroImage: "https://nandedcitypune.com/melody/assets/img/Melody%20Big%20League%20Living_Home.webp",
+    image: "/images/clusters/melody-big-league-living_home.webp",
+    heroImage: "/images/clusters/melody-big-league-living_home.webp",
     faqs: [
       { question: "What is the plot size in Melody I, Nanded City?", answer: "Melody I offers premium NA bungalow plots starting from 2,400 sq. ft., ideal for independent villa construction." },
       { question: "Is Melody I MahaRERA registered?", answer: "Yes, Melody I is a MahaRERA registered project with registration number P52100051948." }
@@ -44,8 +44,8 @@ export const clusters: Cluster[] = [
     units: "Exclusive Plotted Development",
     description: "Melody Bungalow Community Pune — Phase II of the most aspiring NA plot development. Premium residential plots in Nanded City Township Pune for elite professionals.",
     highlights: ["Independent Plots Sinhagad Road", "Luxury Plot Community", "Gated Township Land", "MahaRERA Registered Plots"],
-    image: "https://nandedcitypune.com/melody/assets/img/Melody%20Big%20League%20Living_Home.webp",
-    heroImage: "https://nandedcitypune.com/melody/assets/img/Melody%20Big%20League%20Living_Home.webp",
+    image: "/images/clusters/melody-big-league-living_home.webp",
+    heroImage: "/images/clusters/melody-big-league-living_home.webp",
     faqs: [
       { question: "How many plots are available in Melody II?", answer: "Melody II is a boutique plotted development. Contact our sales team for current real-time inventory on Sinhagad Road." },
       { question: "What is the possession status of Melody II plots?", answer: "Possession for Melody II NA plots is currently ongoing, allowing you to begin your villa construction soon." }
@@ -70,8 +70,8 @@ export const clusters: Cluster[] = [
     units: "Exclusive Plotted Development",
     description: "Melody Luxury Plots — The final phase of Nanded City's premier bungalow lifestyle plots. High appreciation land investment on Sinhagad Road.",
     highlights: ["Villa Style Living", "Build-Ready NA Plots", "Township Plotted Project", "Private Gated Entrance"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2026/01/melody-banner-img-scaled.webp",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2026/01/melody-banner-img-scaled.webp",
+    image: "/images/clusters/melody-banner-img-scaled.webp",
+    heroImage: "/images/clusters/melody-banner-img-scaled.webp",
     faqs: [
       { question: "What makes Melody III plots different?", answer: "Melody III is the latest phase offering the most modern infrastructure and curated gated community features within Nanded City." }
     ],
@@ -95,8 +95,8 @@ export const clusters: Cluster[] = [
     units: "312 Units",
     description: "Aalaap Nanded City — The new launch premium 2.5 BHK and 3 BHK modern flats in Nanded City Township Pune. Early bird pricing for high-growth investment.",
     highlights: ["Aalaap New Launch Opportunity", "Modern Apartments Sinhagad Road", "Upcoming Premium Homes", "Township Lifestyle Access"],
-    image: "https://nandedcitypune.com/aalaap/assets/img/img-hero-banner-02.jpg",
-    heroImage: "https://nandedcitypune.com/aalaap/assets/img/img-hero-banner-02.jpg",
+    image: "/images/clusters/img-hero-banner-02.jpg",
+    heroImage: "/images/clusters/img-hero-banner-02.jpg",
     faqs: [
       { question: "What are the configuration options in Aalaap-I?", answer: "Aalaap-I offers modern 2 BHK and 3 BHK residences with carpet areas ranging from 720 to 1,280 sq. ft." },
       { question: "When will I get possession of my Aalaap-I flat?", answer: "The estimated possession for Aalaap-I is June 2027, as per official timelines." }
@@ -121,8 +121,8 @@ export const clusters: Cluster[] = [
     units: "240 Units",
     description: "Saajgiri Nanded City Luxury Flats — The upcoming high-end 3 BHK project on Sinhagad Road. Pre-launch flats Pune township with Sahyadri hill views.",
     highlights: ["Saajgiri Luxury residences", "High Floor Panaromic Views", "Spacious 3 BHK Layouts", "Exclusive Concierge Services"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp",
+    image: "/images/clusters/saajgiri-ncp-banner-img-01.webp",
+    heroImage: "/images/clusters/saajgiri-ncp-banner-img-01.webp",
     faqs: [
       { question: "Is Saajgiri a luxury high-rise project?", answer: "Yes, Saajgiri is a G+28 premium residential tower offering exclusive 3 BHK luxury residences with panoramic Sahyadri hill views." },
       { question: "What is the carpet area of Saajgiri 3 BHK flats?", answer: "Saajgiri offers expansive carpet areas ranging from 1,350 to 1,820 sq. ft., making it one of the largest 3 BHK segments in the township." }
@@ -147,8 +147,8 @@ export const clusters: Cluster[] = [
     units: "180 Luxury Residences",
     description: "Harmony Nanded City — The pinnacle of ultra-luxury 3.5 & 4.5 BHK apartments on Sinhagad Road Pune. Palatial living with high ceilings, wrap-around sundecks, and exclusive Club Harmony privileges.",
     highlights: ["Ultra-Luxury 3.5 & 4.5 BHK", "Club Harmony Privilege", "Expansive Valley Views", "Grand Double-Height Lobby"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp",
+    image: "/images/clusters/saajgiri-ncp-banner-img-01.webp",
+    heroImage: "/images/clusters/saajgiri-ncp-banner-img-01.webp",
     faqs: [
       { question: "What configurations are available in Harmony Nanded City?", answer: "Harmony offers ultra-spacious 3.5 BHK and 4.5 BHK residences with expansive carpet areas ranging from 1,650 to 2,450 sq. ft." },
       { question: "Who is Harmony designed for?", answer: "Harmony is crafted for CXOs, business leaders, and discerning families seeking expansive palace-scale living within a fully self-contained 700-acre township." }
@@ -173,8 +173,8 @@ export const clusters: Cluster[] = [
     units: "Exclusive Plotted Development",
     description: "Rhythm Plots Nanded City — Exclusive plot living in a gated township Pune. Premium residential plots with high appreciation land investment potential.",
     highlights: ["Exclusive Bungalow Land", "Residential Plots Sinhagad Road", "Luxury Plot Segment Pune", "Ready Possession Plots"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2022/01/rhy-hvr-img.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2022/01/rhy-hvr-img.jpg",
+    image: "/images/clusters/rhy-hvr-img.jpg",
+    heroImage: "/images/clusters/rhy-hvr-img.jpg",
     faqs: [
       { question: "What is the plot size in Rhythm I?", answer: "Rhythm I offers premium residential bungalow plots starting from 2,400 sq. ft. in a gated community." },
       { question: "Is Rhythm I MahaRERA registered?", answer: "Yes, Rhythm I holds MahaRERA registration number P52100028606." }
@@ -198,8 +198,8 @@ export const clusters: Cluster[] = [
     units: "420 Units",
     description: "Asawari Nanded City Family Apartments — Peaceful living on Sinhagad Road with safe residential cluster living. Ready-to-move family-friendly flats.",
     highlights: ["Asawari Resale Flats", "Asawari 2 BHK Nanded City", "Peaceful Residential Society", "Top Township Amenities"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2017/10/aswari-1.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2017/10/aswari-1.jpg",
+    image: "/images/clusters/aswari-1.jpg",
+    heroImage: "/images/clusters/aswari-1.jpg",
     faqs: [
       { question: "What configurations are available in Asawari Nanded City?", answer: "Asawari offers well-planned 2 BHK and 3 BHK family residences with carpet areas ranging from 840 to 1,350 sq. ft." },
       { question: "Is Asawari ready to move?", answer: "Yes, Asawari is a delivered and fully inhabited community with verified resale options." }
@@ -223,8 +223,8 @@ export const clusters: Cluster[] = [
     units: "360 Units",
     description: "Sargam high-rise apartments Nanded City — Premium tower apartments with skyline views on Sinhagad Road. Modern tower living for urban professionals.",
     highlights: ["Sargam 2 BHK Nanded City", "Ready Possession Sargam", "High Rise Towers Pune", "Spacious Floor Plans"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2020/01/sargam-completed.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2020/01/sargam-completed.jpg",
+    image: "/images/clusters/sargam-completed.jpg",
+    heroImage: "/images/clusters/sargam-completed.jpg",
     faqs: [
       { question: "What are the flat configurations in Sargam?", answer: "Sargam offers 2 BHK and 2.5 BHK high-rise residences with carpet areas from 760 to 1,100 sq. ft." },
       { question: "Is Sargam ready for immediate occupancy?", answer: "Yes, Sargam is fully delivered and occupied, with resale units available." }
@@ -248,8 +248,8 @@ export const clusters: Cluster[] = [
     units: "288 Units",
     description: "Pancham Phase 1 & Phase 2 modern apartments Nanded City — Smart layout 2 BHK flats on Sinhagad Road with urban lifestyle infrastructure. MahaRERA P52100000288.",
     highlights: ["Pancham Phase 1 & 2", "MahaRERA P52100000288", "Smart 2 BHK Urban Design", "Ready Possession Resale"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2020/01/pancham-completed.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2020/01/pancham-completed.jpg",
+    image: "/images/clusters/pancham-completed.jpg",
+    heroImage: "/images/clusters/pancham-completed.jpg",
     faqs: [
       { question: "What is the MahaRERA number for Pancham Phase 2?", answer: "Pancham Phase II in Nanded City holds MahaRERA registration number P52100000288." },
       { question: "Are resale flats available in Pancham?", answer: "Yes, verified resale 2 BHK apartments in Pancham Phase 1 and 2 are regularly available. Contact our resale advisory desk." }
@@ -273,8 +273,8 @@ export const clusters: Cluster[] = [
     units: "336 Units",
     description: "Lalit compact flats Nanded City — Efficient homes and compact urban apartments. Low maintenance lifestyle with smart family layouts.",
     highlights: ["Lalit Resale Flats", "Compact Smart Homes", "Low Maintenance Living", "Efficient Carpet Area"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2017/10/latil-1.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2017/10/latil-1.jpg",
+    image: "/images/clusters/latil-1.jpg",
+    heroImage: "/images/clusters/latil-1.jpg",
     faqs: [
       { question: "What configurations does Lalit offer?", answer: "Lalit offers premium 2.5 BHK and 3 BHK family homes with carpet areas from 1,050 to 1,560 sq. ft." },
       { question: "What is the handover status of Lalit?", answer: "Lalit is an established, delivered community with active society amenities." }
@@ -298,8 +298,8 @@ export const clusters: Cluster[] = [
     units: "256 Units",
     description: "Bageshree premium flats Nanded City — Spacious homes and upgraded lifestyle apartments. Luxury mid-segment living with modern clubhouse amenities.",
     highlights: ["Bageshree 2 BHK flats", "Spacious Family Homes", "Upgraded Lifestyle towers", "Premium Amenities Access"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2024/02/Bageshree.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2024/02/Bageshree.jpg",
+    image: "/images/clusters/bageshree.jpg",
+    heroImage: "/images/clusters/bageshree.jpg",
     faqs: [
       { question: "What are the sizes in Bageshree?", answer: "Bageshree features well-planned 2 BHK homes with 650 to 920 sq. ft. carpet area." },
       { question: "Are resale flats available in Bageshree?", answer: "Yes, verified resale 2 BHK flats in Bageshree are available for immediate possession." }
@@ -323,8 +323,8 @@ export const clusters: Cluster[] = [
     units: "480 Units",
     description: "Kalashree large carpet flats Nanded City — Premium 3 BHK luxury family homes in Pune. High carpet area flats for elite residential living.",
     highlights: ["Kalashree 3 BHK Nanded City", "Large Carpet Area", "Premium Family Homes", "Elite Residential Project"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2024/02/Kalashree-Bulding-01.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2024/02/Kalashree-Bulding-01.jpg",
+    image: "/images/clusters/kalashree-bulding-01.jpg",
+    heroImage: "/images/clusters/kalashree-bulding-01.jpg",
     faqs: [
       { question: "What makes Kalashree distinct?", answer: "Kalashree offers some of the largest carpet areas in Nanded City for 2.5 and 3 BHK luxury living." }
     ],
@@ -347,8 +347,8 @@ export const clusters: Cluster[] = [
     units: "320 Units",
     description: "Madhuvanti family apartments Nanded City — Well-planned 2 BHK homes on Sinhagad Road. Ideal for home buyers needing 700-acre township lifestyle infrastructure.",
     highlights: ["Madhuvanti 2 BHK Flats", "Family Township Living", "Peaceful Residential Society", "High Resale Demand"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2017/10/mad-1.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2017/10/mad-1.jpg",
+    image: "/images/clusters/mad-1.jpg",
+    heroImage: "/images/clusters/mad-1.jpg",
     faqs: [
       { question: "What configurations are available in Madhuvanti?", answer: "Madhuvanti offers well-designed 2 BHK family apartments in Nanded City with efficient carpet layouts." }
     ],
@@ -371,8 +371,8 @@ export const clusters: Cluster[] = [
     units: "240 Units",
     description: "Sarang view apartments Nanded City — Green facing flats Pune with hill-facing views. Nature-connected living on Sinhagad Road.",
     highlights: ["Sarang Scenic Living", "Hill View Flats Pune", "Green Zone Residency", "Peaceful Hillside Homes"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2017/10/sar-1-1.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2017/10/sar-1-1.jpg",
+    image: "/images/clusters/sar-1-1.jpg",
+    heroImage: "/images/clusters/sar-1-1.jpg",
     faqs: [
       { question: "What views does Sarang offer?", answer: "Sarang offers scenic hillside views and tranquil green landscape living on Sinhagad Road." }
     ],
@@ -395,8 +395,8 @@ export const clusters: Cluster[] = [
     units: "180 Units",
     description: "Shubh Kalyan luxury flats Nanded City — Elite residential project Pune with gated luxury lifestyle. Premium Residences on Sinhagad Road.",
     highlights: ["Shubh Kalyan Luxury residences", "Elite Lifestyle towers", "Private Luxury enclave", "High-end High Rise"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2017/10/shu-1.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2017/10/shu-1.jpg",
+    image: "/images/clusters/shu-1.jpg",
+    heroImage: "/images/clusters/shu-1.jpg",
     faqs: [
       { question: "What are the flat configurations in Shubh Kalyan?", answer: "Shubh Kalyan features expansive 3 BHK luxury residences with carpet areas from 1,200 to 1,600 sq. ft." }
     ],
@@ -419,8 +419,8 @@ export const clusters: Cluster[] = [
     units: "220 Units",
     description: "Sur peaceful homes Nanded City — Calm living on Sinhagad Road with balanced lifestyle apartments. Stress-free residential community.",
     highlights: ["Sur Peaceful Living", "Quiet Township Homes", "Balanced Layout Flats", "Senior-Friendly Community"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2017/10/aswari-1.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2017/10/aswari-1.jpg",
+    image: "/images/clusters/aswari-1.jpg",
+    heroImage: "/images/clusters/aswari-1.jpg",
     faqs: [
       { question: "What is the living environment in Sur?", answer: "Sur is a peaceful residential cluster featuring serene 2 BHK apartments from 620 to 900 sq. ft." }
     ],
@@ -443,8 +443,8 @@ export const clusters: Cluster[] = [
     units: "840 Units",
     description: "Mangal Bhairav residential cluster Nanded City — Well-connected 2 BHK flats on Sinhagad Road with access to 700-acre township amenities and green corridors.",
     highlights: ["Mangal Bhairav 2 BHK", "Ready to Move Resale", "High Rental Demand", "700-Acre Township Access"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2020/01/pancham-completed.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2020/01/pancham-completed.jpg",
+    image: "/images/clusters/pancham-completed.jpg",
+    heroImage: "/images/clusters/pancham-completed.jpg",
     faqs: [
       { question: "What configurations are in Mangal Bhairav?", answer: "Mangal Bhairav offers 2 BHK apartments in Nanded City with excellent connectivity and strong rental demand." }
     ],
@@ -467,8 +467,8 @@ export const clusters: Cluster[] = [
     units: "512 Units",
     description: "Janaranjani residential enclave Nanded City — Established community living in Pune's 700-acre township. Ready possession 2 BHK homes near Sinhagad Road.",
     highlights: ["Janaranjani 2 BHK", "Township Living", "Ready Possession", "Gated Security"],
-    image: "https://nandedcitypune.com/wp-content/uploads/2017/10/sar-1-1.jpg",
-    heroImage: "https://nandedcitypune.com/wp-content/uploads/2017/10/sar-1-1.jpg",
+    image: "/images/clusters/sar-1-1.jpg",
+    heroImage: "/images/clusters/sar-1-1.jpg",
     faqs: [
       { question: "What configurations are in Janaranjani?", answer: "Janaranjani features ready-to-move 2 BHK residences inside Nanded City Township Pune." }
     ],
@@ -492,8 +492,8 @@ export const clusters: Cluster[] = [
     units: "Premium Bungalow Plots",
     description: "Dhanashree premium plots Nanded City — Build your own villa in Pune's finest township. Premium land investment with gated plot development.",
     highlights: ["Dhanashree NA Plots", "Luxury Villa Plots", "High Appreciation Land", "Gated Security Plots"],
-    image: "https://nandedcitypune.com/melody/assets/img/overview-back.jpg",
-    heroImage: "https://nandedcitypune.com/melody/assets/img/overview-back.jpg",
+    image: "/images/clusters/overview-back.jpg",
+    heroImage: "/images/clusters/overview-back.jpg",
     faqs: [
       { question: "What are the plot dimensions in Dhanashree?", answer: "Dhanashree offers plots ranging from 2,000 to 4,500 sq. ft. for custom luxury bungalows." },
       { question: "What is the MahaRERA number for Dhanashree?", answer: "Dhanashree holds MahaRERA registration number P52100002425." }

@@ -212,8 +212,8 @@ export default function Home() {
       "name": "Nanded City Township Pune Properties",
       "description": "Premium 2, 2.5, 3, 3.5 & 4.5 BHK flats and branded NA bungalow plots across 700 Acres on Sinhagad Road Pune.",
       "image": [
-        "https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp",
-        "https://nandedcitypune.com/aalaap/assets/img/img-hero-banner-02.jpg"
+        "https://www.nanded-city.in/images/clusters/saajgiri-ncp-banner-img-01.webp",
+        "https://www.nanded-city.in/images/clusters/img-hero-banner-02.jpg"
       ],
       "brand": {
         "@type": "Brand",

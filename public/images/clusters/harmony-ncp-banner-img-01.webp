@@ -1,0 +1,2017 @@
+<!DOCTYPE html>
+<html lang="en-US" class="no-js">
+
+<head>
+  <meta name="google-site-verification" content="_zJwP3zE5HCz-4Cbuwjq4Ty29lK6DS2OkaARRndqEIE" />
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <meta property="og:type" content="business.business">
+  <meta property="og:url" content="https://nandedcitypune.com/">
+  <meta property="og:image" content="https://nandedcitypune.com/wp-content/themes/nandedcity/images/nc-headers.png">
+  <meta property="business:contact_data:street_address" content="Nanded City, Sinhagad Road">
+  <meta property="business:contact_data:locality" content="Pune">
+  <meta property="business:contact_data:region" content="Maharastra">
+  <meta property="business:contact_data:postal_code" content="411 068">
+  <meta property="business:contact_data:country_name" content="india">
+  <meta name="google-site-verification" content="ycJhq9G5aCqE6aiB3w5KmHAmHcl1eOCjB1BCu9Yeoo0" />
+  <meta name="facebook-domain-verification" content="b6aa116w5hxyk16jwdupmtn8r4h7yf" />
+  <link rel="profile" href="http://gmpg.org/xfn/11">
+  <link rel="pingback" href="https://nandedcitypune.com/xmlrpc.php">
+  <link rel="icon" type="image/png" sizes="16x16"
+    href="https://nandedcitypune.com/wp-content/themes/nandedcity/images/favicon-16x16.png">
+  <!--[if lt IE 9]>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/html5.js"></script>
+<![endif]-->
+  <link href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/style.css" rel="stylesheet">
+  <link href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/responsive.css" rel="stylesheet">
+  <link href="https://nandedcitypune.com/wp-content/themes/nandedcity/js/scorll/scrolling-nav.css" rel="stylesheet">
+  <link href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/stylesheet.css" rel="stylesheet">
+  <link href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/feedback.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.css" rel="stylesheet">
+  <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+  <!--[if lt IE 9]>
+<script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+<script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+  <link href="https://fonts.googleapis.com/css?family=Prata" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Vollkorn|Work+Sans:100,200,300,400,500,600,700,800,900"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/jquery.fancybox.min.css"
+    media="screen">
+  <link rel="stylesheet" href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://nandedcitypune.com/wp-content/themes/nandedcity/css/venom-button.min.css">
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-110580491-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'UA-110580491-1');
+  </script>
+  <!-- Global site tag (gtag.js) - Google Ads: 825412409 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-825412409"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'AW-825412409');
+  </script>
+  <!-- Facebook Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1601218736739842');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1601218736739842&ev=PageView&noscript=1" /></noscript>
+  <!-- End Facebook Pixel Code -->
+  <!-- Taboola Pixel Code -->
+  <script type='text/javascript'>
+    window._tfa = window._tfa || [];
+    window._tfa.push({ notify: 'event', name: 'page_view', id: 1333147 });
+    !function (t, f, a, x) {
+      if (!document.getElementById(x)) {
+        t.async = 1; t.src = a; t.id = x; f.parentNode.insertBefore(t, f);
+      }
+    }(document.createElement('script'),
+      document.getElementsByTagName('script')[0],
+      '//cdn.taboola.com/libtrc/unip/1333147/tfa.js',
+      'tb_tfa_script');
+  </script>
+  <!-- End of Taboola Pixel Code -->
+  <script>(function(html){html.className = html.className.replace(/\bno-js\b/,'js')})(document.documentElement);</script>
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v27.6 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Nanded City Pune | 2, 2.5 &amp; 3 BHK Luxury Residential Flats</title>
+	<meta name="description" content="Nanded City developers offer 2BHK, 2.5BHK &amp; 3BHK luxury residential apartments in Sinhagad Road, Pune with world-class amenities." />
+	<link rel="canonical" href="https://nandedcitypune.com/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Nanded City Pune | 2, 2.5 &amp; 3 BHK Luxury Residential Flats" />
+	<meta property="og:description" content="Nanded City developers offer 2BHK, 2.5BHK &amp; 3BHK luxury residential apartments in Sinhagad Road, Pune with world-class amenities." />
+	<meta property="og:url" content="https://nandedcitypune.com/" />
+	<meta property="og:site_name" content="Nandedcity" />
+	<meta property="article:publisher" content="https://www.facebook.com/nandedcitypune/" />
+	<meta property="article:modified_time" content="2024-10-23T10:54:04+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@NandedCity_Pune" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/nandedcitypune.com\/","url":"https:\/\/nandedcitypune.com\/","name":"Nanded City Pune | 2, 2.5 & 3 BHK Luxury Residential Flats","isPartOf":{"@id":"https:\/\/nandedcitypune.com\/#website"},"about":{"@id":"https:\/\/nandedcitypune.com\/#organization"},"datePublished":"2022-12-27T06:44:25+00:00","dateModified":"2024-10-23T10:54:04+00:00","description":"Nanded City developers offer 2BHK, 2.5BHK & 3BHK luxury residential apartments in Sinhagad Road, Pune with world-class amenities.","breadcrumb":{"@id":"https:\/\/nandedcitypune.com\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/nandedcitypune.com\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/nandedcitypune.com\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https:\/\/nandedcitypune.com\/#website","url":"https:\/\/nandedcitypune.com\/","name":"Nandedcity","description":"Developers &amp; Construction Company Limited","publisher":{"@id":"https:\/\/nandedcitypune.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/nandedcitypune.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/nandedcitypune.com\/#organization","name":"Nanded City Pune","url":"https:\/\/nandedcitypune.com\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/nandedcitypune.com\/#\/schema\/logo\/image\/","url":"https:\/\/nandedcitypune.com\/wp-content\/uploads\/2020\/08\/NC_Logo-720-x-720-px.jpg","contentUrl":"https:\/\/nandedcitypune.com\/wp-content\/uploads\/2020\/08\/NC_Logo-720-x-720-px.jpg","width":721,"height":721,"caption":"Nanded City Pune"},"image":{"@id":"https:\/\/nandedcitypune.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/nandedcitypune\/","https:\/\/x.com\/NandedCity_Pune","https:\/\/www.instagram.com\/nandedcity\/","https:\/\/www.linkedin.com\/company\/nanded-city-development-construction-company-limited\/","https:\/\/in.pinterest.com\/nandedcitypune\/","https:\/\/www.youtube.com\/channel\/UCrnK6D3E4PbTBTT8ANf_ucg\/videos","https:\/\/en.wikipedia.org\/wiki\/Nanded_City,_Pune"]}]}</script>
+	<meta name="google-site-verification" content="_zJwP3zE5HCz-4Cbuwjq4Ty29lK6DS2OkaARRndqEIE" />
+	<meta name="p:domain_verify" content="fcd7f064749d8d144fb350fabe68358c" />
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Nandedcity &raquo; Feed" href="https://nandedcitypune.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Nandedcity &raquo; Comments Feed" href="https://nandedcitypune.com/comments/feed/" />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/nandedcitypune.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.13"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://nandedcitypune.com/wp-includes/css/dist/block-library/style.min.css?ver=6.8.13' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://nandedcitypune.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7' type='text/css' media='all' />
+<link rel='stylesheet' id='wptables-public-css' href='https://nandedcitypune.com/wp-content/plugins/wptables/build/css/wptables.min.css?ver=1.3.9' type='text/css' media='all' />
+<link rel='stylesheet' id='twentyfifteen-fonts-css' href='https://fonts.googleapis.com/css?family=Noto+Sans%3A400italic%2C700italic%2C400%2C700%7CNoto+Serif%3A400italic%2C700italic%2C400%2C700%7CInconsolata%3A400%2C700&#038;subset=latin%2Clatin-ext' type='text/css' media='all' />
+<link rel='stylesheet' id='genericons-css' href='https://nandedcitypune.com/wp-content/themes/nandedcity/genericons/genericons.css?ver=3.2' type='text/css' media='all' />
+<link rel='stylesheet' id='twentyfifteen-style-css' href='https://nandedcitypune.com/wp-content/themes/nandedcity/style.css?ver=6.8.13' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<link rel='stylesheet' id='twentyfifteen-ie-css' href='https://nandedcitypune.com/wp-content/themes/nandedcity/css/ie.css?ver=20141010' type='text/css' media='all' />
+<![endif]-->
+<!--[if lt IE 8]>
+<link rel='stylesheet' id='twentyfifteen-ie7-css' href='https://nandedcitypune.com/wp-content/themes/nandedcity/css/ie7.css?ver=20141010' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='fancybox-css' href='https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/jquery.fancybox.min.css?ver=6.8.13' type='text/css' media='screen' />
+<style id='fancybox-inline-css' type='text/css'>
+.fancybox-hidden{display:none}#fancybox-content .fancybox-hidden,#fancybox-tmp .fancybox-hidden{display:revert}
+</style>
+<!--[if lt IE 9]>
+<link rel='stylesheet' id='fancybox-ie-css' href='https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/jquery.fancybox-ie.min.css' type='text/css' media='screen' />
+<style id='fancybox-ie-inline-css' type='text/css'>
+/* IE6 */
+.fancybox-ie6 #fancybox-close{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_close.png",sizingMethod="scale")}
+.fancybox-ie6 #fancybox-left-ico{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_nav_left.png",sizingMethod="scale")}
+.fancybox-ie6 #fancybox-right-ico{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_nav_right.png",sizingMethod="scale")}
+.fancybox-ie6 #fancybox-title-over{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_title_over.png",sizingMethod="scale");zoom:1}
+.fancybox-ie6 #fancybox-title-float-left{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_title_left.png",sizingMethod="scale")}
+.fancybox-ie6 #fancybox-title-float-main{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_title_main.png",sizingMethod="scale")}
+.fancybox-ie6 #fancybox-title-float-right{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_title_right.png",sizingMethod="scale")}
+#fancybox-loading.fancybox-ie6 div{background:transparent;filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_loading.png",sizingMethod="scale")}
+/* IE6, IE7, IE8 */
+.fancybox-ie #fancybox-title-over{background-image:url(https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_title_over.png)}
+.fancybox-ie #fancybox-bg-n{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_n.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-bg-ne{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_ne.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-bg-e{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_e.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-bg-se{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_se.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-bg-s{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_s.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-bg-sw{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_sw.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-bg-w{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_w.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-bg-nw{filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/fancy_shadow_nw.png",sizingMethod="scale")}
+.fancybox-ie #fancybox-left, .fancybox-ie #fancybox-right{background-image:url("https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/blank.gif");}
+</style>
+<![endif]-->
+<link rel='stylesheet' id='jquery-ui-smoothness-css' href='https://nandedcitypune.com/wp-content/plugins/contact-form-7/includes/js/jquery-ui/themes/smoothness/jquery-ui.min.css?ver=1.12.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='wp-social-sharing-css' href='https://nandedcitypune.com/wp-content/plugins/wp-social-sharing/static/socialshare.css?ver=1.6' type='text/css' media='all' />
+<script type="text/javascript" src="https://nandedcitypune.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/wptables/build/js/wptables.min.js?ver=1.3.9" id="wptables-public-js"></script>
+<link rel="https://api.w.org/" href="https://nandedcitypune.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://nandedcitypune.com/wp-json/wp/v2/pages/1607" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://nandedcitypune.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.13" />
+<link rel='shortlink' href='https://nandedcitypune.com/' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://nandedcitypune.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnandedcitypune.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://nandedcitypune.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnandedcitypune.com%2F&#038;format=xml" />
+</head>
+
+<body>
+  <div id="loader-icon" style="display:none;"><img
+      src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/loader-icon.gif"></div>
+  <!-- <body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top"> -->
+  <div class="container main_header" id="home">
+    <div class="row">
+      <div class="col-md-6 col-xs-6 col-sm-6">
+        <div class="logo">
+          <a href="https://nandedcitypune.com">
+            <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/nc-logo.png"
+              alt="Luxury Residential Apartments in Pune"></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-xs-6 col-sm-6">
+        <div class="mgr-logo">
+          <!--<span class="blink">
+<a href="http://nandedcitypune.com/?page_id=779/" >
+Stream View
+</a>
+</span>-->
+          <a href="https://magarpattacitygroup.com/" target="_blank"> <img
+              src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/magarpatta-brand-logo.webp"
+              alt="3 BHK Residential Apartments in Pune"></a>
+        </div>
+      </div>
+            <ul class="social_media">
+        <li><a href="https://www.facebook.com/nandedcitypune/" target="_blank"><i class="fa fa-facebook"
+              aria-hidden="true"></i></a></li>
+        <li><a href="https://twitter.com/NandedCity_Pune" target="_blank"><i class="fa fa-twitter"
+              aria-hidden="true"></i></a></li>
+        <li><a href="https://www.linkedin.com/company/nanded-city-development-construction-company-limited/"
+            target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+        <li><a href="https://www.instagram.com/nandedcity/" target="_blank"><i class="fa fa-instagram"
+              aria-hidden="true"></i></a></li>
+        <li><a href="https://www.youtube.com/channel/UCrnK6D3E4PbTBTT8ANf_ucg/videos" target="_blank"><i
+              class="fa fa-youtube" aria-hidden="true"></i></a></li>
+        <!--<li><a href="https://plus.google.com/u/0/108032155877122215761" target="_blank"><i class="fa fa-google-plus" aria-hidden="true"></i></a></li>-->
+        <!--<li><a href="https://in.pinterest.com/nandedcitypune/" target="_blank"><i class="fa fa-pinterest-p" aria-hidden="true"></i></a></li>-->
+        <!-- <li><a href="https://www.linkedin.com/in/nandedcitypune/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li> -->
+        <!--<li><a href="https://punebestlocation.blogspot.in/" target="_blank">
+<img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/blog-icon.png" /></a></li>-->
+      </ul>
+    </div>
+  </div>
+  </div>
+  <div class="floatWrapper">
+    <div class="float-panel">
+      <div class="container-fulid menubar">
+        <nav class="navbar navbar-default" role="navigation">
+          <!-- Brand and toggle get grouped for better mobile display -->
+          <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse"
+              data-target="#bs-example-navbar-collapse-1">
+              <span class="sr-only">Toggle navigation</span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+            </button>
+          </div>
+          <!-- Collect the nav links, forms, and other content for toggling -->
+          <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul id="top-nav" class="nav navbar-nav"><li id="menu-item-96" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-96"><a href="#" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1"><i class="fa fa-home" aria-hidden="true"></i></a></li>
+<li id="menu-item-16" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16"><a href="#our-work" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">about us</a></li>
+<li id="menu-item-17" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-17"><a href="#concept" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">Community Concept</a></li>
+<li id="menu-item-18" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-18"><a href="#homes" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">Community Homes</a></li>
+<li id="menu-item-19" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-19"><a href="#ame-face" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">amenities &#038; facilities</a></li>
+<li id="menu-item-384" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-384"><a target="_blank" href="https://nandedcitypune.com/symphonyitpark/" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">Symphony IT park</a></li>
+<li id="menu-item-1931" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1931"><a href="https://nandedcitypune.com/destination-center-II/" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">Destination Center &#8211; II</a></li>
+<li id="menu-item-21" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21"><a href="#awards" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">awards</a></li>
+<li id="menu-item-1199" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1199"><a target="_blank" href="https://nandedcitypune.com/channel-partner/" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">Channel partner</a></li>
+<li id="menu-item-1291" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1291"><a href="#" class="page-scroll" data-toggle="modal" data-target=".bs-example-modal-new">Enquire Now</a></li>
+<li id="menu-item-22" class="br-con menu-item menu-item-type-custom menu-item-object-custom menu-item-22"><a href="#contact" class="page-scroll" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">Contact Us</a></li>
+</ul>          </div><!-- /.navbar-collapse -->
+        </nav>
+      </div>
+    </div>
+  </div><!--1 top owl slider start -->
+<div class="owl-carousel slide" id="slider">
+    
+    <div>
+        <a href="https://nandedcitypune.com/saajgiri/" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/12/mcg-bbb-ncp-banner-img.webp" title="" alt="Nandedcitypune" />
+        </a>
+    </div>
+    
+    <div>
+        <a href="https://nandedcitypune.com/saajgiri/" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/09/shubh-shuruaat-ncp-banner.webp" title="" alt="Saajgiri" />
+        </a>
+    </div>
+    <div>
+        <a href="https://nandedcitypune.com/harmony/" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/11/Harmony_Apartments_Sales_Home_Banner-scaled.jpeg" title="" alt="Saajgiri" />
+        </a>
+    </div>
+    <!-- <div>
+        <a href="https://nandedcitypune.com/saajgiri/" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/08/ncp-saajgiri-banner-img-scaled.webp" title="" alt="Saajgiri" />
+        </a>
+    </div> -->
+    <!--<div>-->
+    <!--    <a href="https://nandedcitypune.com/harmony/" target="_blank">-->
+    <!--        <img src="https://nandedcitypune.com/wp-content/uploads/2026/08/ncp-harmony-apartment-banner-img.webp" title="" alt="Saajgiri" />-->
+    <!--    </a>-->
+    <!--</div>-->
+    <!-- <div>
+        <a href="https://nandedcitypune.com/saajgiri/" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp" title="" alt="Saajgiri" />
+        </a>
+    </div>
+    <div>
+        <a href="https://nandedcitypune.com/saajgiri/" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-02.webp" title="" alt="Saajgiri" />
+        </a>
+    </div>
+    <div>
+        <a href="https://nandedcitypune.com/saajgiri/" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-03.webp" title="" alt="Saajgiri" />
+        </a>
+    </div> -->
+    <!--<div>-->
+    <!--    <a href="https://nandedcitypune.com/saajgiri/" target="_blank">-->
+    <!--        <img src="https://nandedcitypune.com/wp-content/uploads/2026/01/saajgairi-banner-img.webp" title="" alt="Saajgiri" />-->
+    <!--    </a>-->
+    <!--</div>-->
+    <!--<div>-->
+    <!--    <a href="https://nandedcitypune.com/melody/" target="_blank">-->
+    <!--        <img src="https://nandedcitypune.com/wp-content/uploads/2026/01/melody-banner-img-scaled.webp" title="" alt="Melody" />-->
+    <!--    </a>-->
+    <!--</div>-->
+    <!--<div>-->
+    <!--    <a href="https://nandedcitypune.com/aalaap/" target="_blank">-->
+    <!--        <img src="https://nandedcitypune.com/wp-content/uploads/2026/01/aalaap-banner-img-scaled.webp" title="" alt="Aalaap" />-->
+    <!--    </a>-->
+    <!--</div>-->
+</div><!--1 top owl slider END -->
+<!--about-us1 start-->
+<!--2 yt 23 YEAR LEGACY start-->
+<div class="yt-vido-mcg">
+    <h2>The 25 Year Legacy of Building Lifestyles</h2>
+    <div class="yt-frame-mcg">
+        <a class="fancybox-youtube" href="https://www.youtube.com/embed/sJqtnIhChME?autoplay=1"><img src="https://nandedcitypune.com/wp-content/uploads/2022/01/ergwea.jpg" width="100%" /></a>
+    </div>
+</div>
+<!--2 yt 23 YEAR LEGACY END-->
+<!--3 magarpatta cybercity start-->
+<div class="container">
+    <div class="row">
+        <div class="idea">
+            <div class="col-md-6 col-xs-6 col-sm-6 text-center">
+                <h1>magarpatta city</h1>
+                <h2>now one of the top 10 liveable cities in india</h2>
+                <div class="in-img img-wrapper">
+                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/idea-img.jpg" alt="2.5 BHK Apartments in Pune" />
+                </div>
+            </div>
+            <div class="col-md-6 col-xs-6 col-sm-6 text-center">
+                <h3>CYBERCITY</h3>
+                <h2>The inception of IT Revolution</h2>
+                <div class="in-img img-wrapper">
+                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/cybercity.jpg" alt="Best Gated Community in Pune" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--3 magarpatta cybercity END-->
+<!--4  EXTENDED REVOLUTION start-->
+<div class="our_works_" id="our-work">
+    <h2>our extended revolution</h2>
+</div>
+<div class="about_us">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3">
+                <h2 class="text-center">About us</h2>
+                <div class="ab-line"></div>
+            </div>
+            <div class="col-md-9">
+                <p class="text-justify">Inspired by the internationally renowned Magarpatta City Model, Nanded City Development and Construction Company Ltd. is a modern, eco-friendly and futuristic living that boasts of residential apartments, IT park, educational institutes, hospitals, Gymkhana, Bus Terminus, Sports Center, Jogging Track, Eco park, Destination Center-I and many other facilities inside this gated community.</p>
+                <p>Located on Sinhagad Road, it is an area that is growing as a prime residential and commercial destination. nanded City is conveniently located and is easily accessible yet away from the chaos of the city. The vast green and thoughtful architecture only add to the beauty of the surrounding areas. In totality, a place like this strikes the perfect balance between nature, eco-friendly lifestyle and modern, world class development.</p>
+            </div>
+        </div>
+    </div>
+    <div class="ab-img">
+        <div class="hidden-xs"><div class="sip-wrapper" id="sip-wrapper-353">
+	<img src="https://nandedcitypune.com/wp-content/uploads/2020/01/mlayout-new.jpg" alt="Upcoming Residential Townships in Pune" />
+	            <div  class="sip-point sip-point-icon-image" data-left="70.671178793006" data-top="48.0920654149" style=" ">
+              <img class="sip-point-image" src="https://nandedcitypune.com/wp-content/uploads/2026/07/transparent-icon.png" />
+                </div>
+  </div>
+</div>
+        <div class="hidden-sm hidden-md hidden-lg">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2020/01/mlayout-new.jpg" alt="Best Gated Community in Pune" alt="Best Gated Community in Pune" />
+        </div>
+    </div>
+</div>
+<!--4  EXTENDED REVOLUTION end-->
+</div>
+<!--about-us1 start-->
+<!--5 visioin mission start-->
+<div class="tiles">
+    <div class="tile col-md-6 tl-br v-bg col-sm-6 col-xs-12">
+        <div class="col-md-6 left">
+            Vision
+        </div>
+        <div class="col-md-4 right">
+            <p>To be the pioneers in enhancing lifestyles of our customers &amp; stakeholders by creating Integrated Sustainable Townships through an Inclusive Growth Model of partnering with the landowners.</p>
+        </div>
+    </div>
+    <div class="tile col-md-6 col-sm-6 col-xs-12 m-bg">
+        <div class="col-md-6 left">
+            Mission
+        </div>
+        <div class="col-md-4 right">
+            <p>
+                Our mission is to showcase a new outlook on life which lays emphasis on proper environmental control, good living standards, a modern educational system and state-of-the-art working conditions, all in a secure environment.
+            </p>
+        </div>
+    </div>
+</div>
+<!--5 visioin mission end-->
+<div class="clearfix"></div>
+<!--6 hover box start-->
+<div class="hvrbox" id="concept">
+    <div class="container">
+        <div class="row">
+            <h2>The<br>Happy<br>COMMUNITY</h2>
+            <div class="hvrbox-layer_top">
+                <div class="hvrbox-text">
+                    <h2>The Happy COMMUNITY</h2>
+                </div>
+            </div>
+            <div class="col-md-4 col-xs-4 col-sm-4 widg mob-widg">
+                <a href="?page_id=31">
+                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/township-living.jpg" alt="new residential properties in pune" /></a>
+            </div>
+            <div class="col-md-4 col-xs-4 col-sm-4 widg mob-widg">
+                <a href="?page_id=33">
+                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/community-living.jpg" alt="3 bhk flats in pune" /></a>
+            </div>
+            <div class="col-md-4 col-xs-4 col-sm-4 widg mob-widg">
+                <a href="?page_id=404">
+                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/nan-cityzen-zone.jpg" alt="flats for sale in nanded city pune" />
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!--6 hover box end-->
+<!--7 COMMUNITY HOMES start-->
+<section class="our_works our-home" id="homes">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="our_works_">
+                <h2>
+                    our COMMUNITY HOMES</h2>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 col-xs-12 col-sm-4 nopadding color_one">
+                <div class="img-wrapper">
+                    <a href="?page_id=26">
+                        <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/completed-pro-image.jpg" alt="3 bhk flats in sinhagad road pune" />
+                        <div class="ser">
+                            <a href="?page_id=26">COMPLETED PROJECTS</a>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-4 col-xs-12 col-sm-4 nopadding color_two">
+                <div class="img-wrapper">
+                    <a href="?page_id=28">
+                        <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/new-launch.jpg" alt="new construction projects in pune" />
+                        <div class="ser">
+                            <a href="?page_id=28">ongoing PROJECTS</a>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- <div class="col-md-4 col-xs-12 col-sm-4 nopadding color_one">
+                <div class="img-wrapper">
+                    <a href="?page_id=983">
+                        <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/rhytham-spimg.jpg" alt="3 bhk flats in sinhagad road pune" />
+                        <div class="ser">
+                            <a href="?page_id=983">New Launch</a>
+                        </div>
+                    </a>
+                </div>
+            </div> -->
+            <div class="col-md-4 col-xs-12 col-sm-4 nopadding color_one">
+                <div class="img-wrapper">
+                    <a href="?page_id=983">
+                        <img src="https://nandedcitypune.com/wp-content/uploads/2026/01/saajgiri-new-launch.webp" alt="3 bhk flats in sinhagad road pune" />
+                        <div class="ser">
+                            <a href="?page_id=983">New Launch</a>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--7 COMMUNITY HOMES end-->
+<div class="clearfix"></div>
+<!--8 amenities start-->
+<section class="our_works" id="ame-face">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="our_works_">
+                <h2>
+                    amenities & facilities</h2>
+            </div>
+        </div>
+    </div>
+</section>
+<!--8 amenities end-->
+<div class="clearfix"></div>
+<div class="ame-new">
+    <div class="container flip-width">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <h2>restricted / limited facilities</h2>
+            </div>
+            <!--flip image start-->
+             <div class="flip-pad">
+        <div class="col-md-4 col-xs-6 col-sm-4">
+            <div class="flip-container" ontouchstart="this.classList.toggle('hover');">
+                <div class="flipper"><div class="front"><div class="back-logo"> 
+                <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/front/swimm.jpg" title="Swimming Pool" alt="2 3 bhk flat for sale near sinhagad road pune">
+                </div>
+                <div class="back-title"> Swimming Pool</div>
+                </div>
+                <div class="back"> 
+                <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/back/swim-back.jpg" title="Swimming Pool" alt="2 3 bhk flat for sale near sinhagad road pune">
+                </div>
+                </div>
+                </div>
+                </div>
+                <div class="col-md-4 col-xs-6 col-sm-4">
+                    <div class="flip-container" ontouchstart="this.classList.toggle('hover');">
+                        <div class="flipper"><div class="front"><div class="back-logo"> 
+                        <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/front/cock.jpg" title="Tennis Court" alt="2bhk apartments in pune">
+                        
+                        </div>
+                        <div class="back-title"> Tennis Court</div></div><div class="back"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/back/cock-back.jpg" title="Tennis Court" alt="2bhk apartments in pune"></div>
+                        </div>
+                        </div>
+                        </div>
+                        <div class="col-md-4 col-xs-6 col-sm-4"><div class="flip-container" ontouchstart="this.classList.toggle('hover');"><div class="flipper"><div class="front"><div class="back-logo"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/front/batment.jpg" title="Badminton court" alt="3bhk luxury flats for sale in pune"></div><div class="back-title"> Badminton court</div></div><div class="back"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/back/tennis-back.jpg" title="Badminton court" alt="3bhk luxury flats for sale in pune"></div></div></div></div><div class="col-md-4 col-xs-6 col-sm-4"><div class="flip-container" ontouchstart="this.classList.toggle('hover');"><div class="flipper"><div class="front">
+                            <div class="back-logo"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/front/open.jpg" title="open amphitheatre" alt="2bhk luxury flats for sale in pune"></div><div class="back-title"> open amphitheatre</div></div><div class="back"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/back/open-amp.jpg" title="open amphitheatre" alt="2bhk luxury flats for sale in pune"></div></div></div></div><div class="col-md-4 col-xs-6 col-sm-4"><div class="flip-container" ontouchstart="this.classList.toggle('hover');"><div class="flipper"><div class="front"><div class="back-logo"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/front/gym.jpg" title="gymnasium" alt="new properties in pune sinhagad road"></div><div class="back-title"> gymnasium</div></div><div class="back"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/back/gym-back.jpg" title="gymnasium" alt="new properties in pune sinhagad road"></div></div></div></div><div class="col-md-4 col-xs-6 col-sm-4"><div class="flip-container" ontouchstart="this.classList.toggle('hover');"><div class="flipper"><div class="front"><div class="back-logo"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/front/skating.jpg" title="skating rink" alt="3bhk luxury flats in pune"></div><div class="back-title"> skating rink</div></div><div class="back"> <img src="https://nandedcitypune.com/wp-content/plugins/product/facilities/back/skating-back.jpg" title="skating rink" alt="3bhk luxury flats in pune"></div></div></div></div>
+                            
+                            
+              <!--sps start-->
+            
+                            <div class="clearfix"></div>
+                            
+                            
+                            <div class="col-md-12 text-center"><h2 class="ame-h1">town level amenities</h2></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/security.jpg" title="24x7 centralized security system" alt="luxury flats in pune"><p>24x7 centralized security system</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/play.jpg" title="Playground (Other than school playgrounds)" alt="upcoming residential projects in pune"><p>Playground (Other than school playgrounds)</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/primary.jpg" title="Primary Schools &amp; High Schools" alt="flat rates in pune"><p>Primary Schools &amp; High Schools</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/medical.jpg" title="Community Health Care Facilities" alt="flats in pune sinhagad road"><p>Community Health Care Facilities</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/com-market.jpg" title="Community Market" alt="flats in sinhagad road"><p>Community Market</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/public.jpg" title="Public Assembly Facilities" alt="2 bhk for sale in pune"><p>Public Assembly Facilities</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/park-gar.jpg" title="Gardens &amp; Parks" alt="property rates in pune"><p>Gardens &amp; Parks</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/msmb.jpg" title="MSEB Sub - stations" alt="ongoing residential projects in pune"><p>MSEB Sub - stations</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/eco.jpg" title="Eco - friendly sustainable Garbage Disposal System" alt="house for sale in pune"><p>Eco - friendly sustainable Garbage Disposal System</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/tank.jpg" title="Water Treatment &amp; Distribution System" alt="2 bhk luxury flats in pune"><p>Water Treatment &amp; Distribution System</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/sweage.jpg" title="Sewage Treatment &amp; Distribution System" alt="residential properties in pune"><p>Sewage Treatment &amp; Distribution System</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/broadband.jpg" title="Broadband enabled with multiple service providers" alt="new housing projects in pune"><p>Broadband enabled with multiple service providers</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/roads.jpg" title="Roads, Footpaths &amp; Streetlights as defined as per Proposed Land Use Plan" alt="2 bhk apartments in pune"><p>Roads, Footpaths &amp; Streetlights as defined as per Proposed Land Use Plan</p></div></div></div></div><div class="col-md-3 col-xs-6 col-sm-4"><div align="center"><div class="style_prevu_kit"><div class="kit-ame"> <img src="https://nandedcitypune.com/wp-content/plugins/product/ourwork/track.jpg" title="Jogging tracks Cycling tracks as defined as per Proposed Land Use Plan" alt="residential flats in pune"><p>Jogging tracks Cycling tracks as defined as per Proposed Land Use Plan</p></div></div></div></div></div>            <!--flip image end-->
+        </div>
+    </div>
+</div>
+<div class="clearfix"></div>
+<div id="">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="our_works_">
+                <h2>our testimonials</h2>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="test-bg">
+    <div class="container">
+        <div class="row">
+            <!-- Carousel Slides start--->
+            <div class="col-md-12">
+<div class="carousel slide" data-ride="carousel" id="quote-carousel">
+<!-- Carousel Slides / Quotes -->
+<div class="carousel-inner text-center qu-height">
+<!-- Quote 1 -->
+
+
+ 
+<div class="item active">
+
+
+
+
+
+<blockquote>
+<div class="row">
+<div class="col-sm-8 col-sm-offset-2">
+<p>It's wonderful integrated city, you will all facilities inside city you want in walkable distance, like schools, marketing place, bank etc . I liked landscape work...more green area, well maintained roads, clean & tidy<i class="fa fa-quote-right" aria-hidden="true"></i></p>
+<h2>Sanjay Kanchi</h2>
+<h3>Software Professional</h3>
+<!--<div class="youtube">
+<h1>click to view</h1>
+<a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+</div>-->
+</div>
+</div>
+</blockquote>
+</div>
+
+<div class="item">
+
+
+
+
+
+<blockquote>
+<div class="row">
+<div class="col-sm-8 col-sm-offset-2">
+<p>A 5 Star Living Experience... Proud to be a Resident of one of the Biggest Residential Project in India... A well planned, Clean Energy, Underground Drainage, Enough Greenery, Roads and Quality Construction... A Resident gets everything he pays for including Schools, Club Houses, Gym, Shopping Mall and now in upcoming days there will be IT park which will produce around 1 Lacs of Job opertunities for youngsters<i class="fa fa-quote-right" aria-hidden="true"></i></p>
+<h2>Rohan Ghatge</h2>
+<h3></h3>
+<!--<div class="youtube">
+<h1>click to view</h1>
+<a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+</div>-->
+</div>
+</div>
+</blockquote>
+</div>
+
+<div class="item">
+
+
+
+
+
+<blockquote>
+<div class="row">
+<div class="col-sm-8 col-sm-offset-2">
+<p>Best city in India. Green city in India. Natural air. Pure water. Clean city. 100%safe & secure city<i class="fa fa-quote-right" aria-hidden="true"></i></p>
+<h2>Sanjay Kadam</h2>
+<h3></h3>
+<!--<div class="youtube">
+<h1>click to view</h1>
+<a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+</div>-->
+</div>
+</div>
+</blockquote>
+</div>
+
+<div class="item">
+
+
+
+
+
+<blockquote>
+<div class="row">
+<div class="col-sm-8 col-sm-offset-2">
+<p>Nice and calm place to stay. Good amenities. Well maintained and planned<i class="fa fa-quote-right" aria-hidden="true"></i></p>
+<h2>Rahul patil</h2>
+<h3></h3>
+<!--<div class="youtube">
+<h1>click to view</h1>
+<a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+</div>-->
+</div>
+</div>
+</blockquote>
+</div>
+
+<div class="item">
+
+
+
+
+
+<blockquote>
+<div class="row">
+<div class="col-sm-8 col-sm-offset-2">
+<p>Truly one of the best living experiences I have had in Pune<i class="fa fa-quote-right" aria-hidden="true"></i></p>
+<h2>Harshad barge</h2>
+<h3></h3>
+<!--<div class="youtube">
+<h1>click to view</h1>
+<a href="#"><i class="fa fa-youtube-play" aria-hidden="true"></i></a>
+</div>-->
+</div>
+</div>
+</blockquote>
+</div>
+
+
+
+
+<!-- Quote 2 -->
+
+<!-- Quote 3 -->
+
+</div>
+<div class="clearfix"></div>
+<!-- Bottom Carousel Indicators -->
+<ol class="carousel-indicators">
+
+ 
+<li data-target="#quote-carousel" data-slide-to="0" class="active">
+                
+<img class="img-responsive " src="https://nandedcitypune.com/wp-content/uploads/2017/10/sanjay.jpg" alt="3bhk apartment in pune">
+</li> <li data-target="#quote-carousel" data-slide-to="1" class="">
+                
+<img class="img-responsive " src="https://nandedcitypune.com/wp-content/uploads/2017/10/rohan.jpg" alt="buy 1 bhk flat in pune">
+</li> <li data-target="#quote-carousel" data-slide-to="2" class="">
+                
+<img class="img-responsive " src="https://nandedcitypune.com/wp-content/uploads/2017/11/sa-kadam.jpg" alt="real estate projects in pune">
+</li> <li data-target="#quote-carousel" data-slide-to="3" class="">
+                
+<img class="img-responsive " src="https://nandedcitypune.com/wp-content/uploads/2017/11/rahul.jpg" alt="2.5 bhk flats in pune">
+</li> <li data-target="#quote-carousel" data-slide-to="4" class="">
+                
+<img class="img-responsive " src="https://nandedcitypune.com/wp-content/uploads/2017/11/harshad.jpg" alt="best residential projects in pune">
+</li> </ol>
+
+<!-- Carousel Buttons Next/Prev -->
+<a data-slide="prev" href="#quote-carousel" class="left carousel-control qa-top">
+<i class="fa fa-caret-left" aria-hidden="true"></i>
+</a>
+<a data-slide="next" href="#quote-carousel" class="right carousel-control qa-top">
+<i class="fa fa-caret-right" aria-hidden="true"></i>
+</a>
+</div>
+</div>
+</div>            <!-- Carousel Slides end--->
+            <div class="t-videos">
+                <div class="col-md-4 col-xs-4 col-sm-4 aw-pad award-kit">
+                    <a href="https://www.youtube.com/watch?v=V-a4Dx7JoNA?autoplay=1&hd=1&rel=0" class="fancybox-youtube">
+                        <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/test-video1.jpg" alt="4 bhk apartments in pune" />
+                    </a>
+                </div>
+                <div class="col-md-4 col-xs-4 col-sm-4 aw-pad award-kit">
+                    <a href="https://www.youtube.com/watch?v=XQWomRug1RI?autoplay=1&hd=1&rel=0" class="fancybox-youtube">
+                        <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/test-video2.jpg" alt="property in mumbai" />
+                    </a>
+                </div>
+                <div class="col-md-4 col-xs-4 col-sm-4 aw-pad award-kit">
+                    <a href="https://www.youtube.com/watch?v=osV-7nB0Rtg?autoplay=1&hd=1&rel=0" class="fancybox-youtube">
+                        <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/test-video3.jpg" alt="new upcoming projects in pune" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="symphony" class="town-bg">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="our_works_">
+                <h2>Symphony IT park</h2>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="se-aw">
+                        <div id="symphony-park" class="owl-carousel">
+                            <div class="post-slide">
+                                <div class="post-content award-kit">
+                                    <img src="https://nandedcitypune.com/wp-content/uploads/2022/11/Symphony-Welcome-Post-02-scaled.jpg" alt="Symphony IT Park">
+                                </div>
+                            </div>
+                            <div class="post-slide">
+                                <div class="post-content award-kit">
+                                    <img src="https://nandedcitypune.com/wp-content/uploads/2022/10/Symphony-invitation-SM-400x-600.jpg" alt="Symphony IT Park">
+                                </div>
+                            </div>
+                            <div class="post-slide">
+                                <div class="post-content award-kit">
+                                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/symphiny-it-park-n1.jpg" alt="flats in sinhagad road pune">
+                                </div>
+                            </div>
+                            <div class="post-slide">
+                                <div class="post-content award-kit">
+                                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/symphiny-it-park-n2.jpg" alt="best Residential projects in Sinhagad Road">
+                                </div>
+                            </div>
+                            <div class="post-slide">
+                                <div class="post-content award-kit">
+                                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/symphiny-it-park-n4.jpg" alt="best Residential projects in Sinhagad Road">
+                                </div>
+                            </div>
+                            <div class="post-slide">
+                                <div class="post-content award-kit">
+                                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/symphiny-it-park-n5.jpg" alt="flats in sinhagad road pune">
+                                </div>
+                            </div>
+                            <div class="post-slide">
+                                <div class="post-content award-kit">
+                                    <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/symphiny-it-park-n6.jpg" alt="2bhk residential apartments for sale in pune">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="awards">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="our_works_">
+                <h2>Awards & Achievements</h2>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="town-bg se-aw">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div id="news-slider" class="owl-carousel">
+                    <div class="post-slide">
+                        <div class="post-content award-kit">
+                            <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/ficci-award.jpg" alt="3bhk residential apartments for sale in pune">
+                        </div>
+                    </div>
+                    <div class="post-slide">
+                        <div class="post-content award-kit">
+                            <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/hoga-clean-award.jpg" alt="2bhk apartments for sale in pune">
+                        </div>
+                    </div>
+                    <div class="post-slide">
+                        <div class="post-content award-kit">
+                            <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/award-new1.jpg" alt="residential property in pune">
+                        </div>
+                    </div>
+                    <div class="post-slide">
+                        <div class="post-content award-kit">
+                            <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/award2.jpg" alt="residential projects in pune">
+                        </div>
+                    </div>
+                    <div class="post-slide">
+                        <div class="post-content award-kit">
+                            <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/award-new3.jpg" alt="upcoming residential projects in Pune">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<section class="our_works" id="contact">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="our_works_">
+                <h2>
+                    contact us</h2>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contactus">
+    <div class="title-box">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-4 col-xs-12 text-center">
+                    <div class="adress"><i class="fa fa-home" aria-hidden="true"></i>
+                        <h2>address:</h2>
+                        <!-- <p>Nanded City, Sinhagad Road, Pune - 411 068. India.</p></div> -->
+                        <p>Nanded, Sinhagad Road, Pune, India.</p>
+                    </div>
+                    <div class="con-line"></div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-xs-6 col-sm-3 text-center">
+                    <div class="adress">
+                        <i class="fa fa-phone" aria-hidden="true"></i>
+                        <h2>phone:</h2>
+                        <p>Enquire for Saajgiri<br><a href="tel:+917996645777">+91 7996645777</a></p>
+                    </div>
+                    <div class="con-line2"></div>
+                </div>
+                <!-- <div class="col-lg-6 col-md-6 col-xs-12 col-sm-6 text-center">
+
+                    <div class="row">
+                        <div class="col-md-6 col-xs-6 col-sm-6 text-center">
+                            <div class="adress">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                                <h2>phone:</h2>
+                                <p>For Melody Enquiry<br><a href="tel:+917996645777">+91 7996645777</a></p>
+                                <p>Tel: <a href="tel:+912067275300">+91 20 67275300/01/02</a></p>
+                                <p>Toll Free No: <a href="tel:18002673002">1800 267 3002</a></p>
+                            </div>
+                            <div class="con-line2"></div>
+                        </div>
+                        <div class="col-md-6 col-xs-6 col-sm-6 text-center">
+                            <div class="adress">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                                <h2>phone:</h2>
+                                <p>For Aalaap Enquiry<br><a href="tel:+917996645777">+91 7996645777</a></p>
+                            </div>
+                            <div class="con-line2"></div>
+                        </div>
+                    </div>
+                </div> -->
+                <div class="col-lg-3 col-md-4 col-xs-6 col-sm-3 text-center em-ml">
+                    <div class="adress">
+                        <i class="fa fa-envelope" aria-hidden="true"></i>
+                        <h2>e-mail:</h2>
+                        <p><a href="mailto:info@nandedcitypune.com">info@nandedcitypune.com</a></p>
+                    </div>
+                    <div class="con-line2"></div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-xs-6 col-sm-3 text-center em-ml">
+                    <div class="enq-btn">
+                        <i class="fa fa-pencil-square" aria-hidden="true"></i>
+                        <!-- <h2>e-mail:</h2> -->
+                        <p><a href="#" data-toggle="modal" data-target=".bs-example-modal-new">enquire now</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="clearfix"></div>
+<div class="col-md-12 nopadding">
+    <div>
+        <!--  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.544258512356!2d73.79801451436792!3d18.45899037587356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc29598f2073f9f%3A0x9115dd346cbab04b!2sNanded+City+Township!5e0!3m2!1sen!2sin!4v1546245922894" width="100%" height="400" frameborder="0" scrolling="no">
+  </iframe> -->
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.566711735587!2d73.79776001489182!3d18.45797198744542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x766385a0c0173e92!2sNanded%20City%20Township%20Marketing%20Office!5e0!3m2!1sen!2sin!4v1596705164538!5m2!1sen!2sin"
+            width="100%" height="400" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false"
+            tabindex="0"></iframe>
+    </div>
+
+</div>
+
+<div class="foot">
+    <div class="foot-adr">
+
+        <!-- <div class="col-md-12 col-xs-12 col-sm-4 text-center" style="margin-bottom: 30px;">
+            <img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"
+                alt="2 bhk flats in dhanori pune" />
+            <div class="link-foot">
+                <a href="https://maharera.maharashtra.gov.in/" target="_blank">https://maharera.maharashtra.gov.in/</a>
+            </div>
+        </div> -->
+
+        <div class="row justify-content-center">
+            <div class="col-md-10 col-md-offset-1">
+
+                <div class="row info-center">
+
+                    <!--<div class="col-md-3 col-xs-12 col-sm-6 text-center" style="padding-bottom:20px">-->
+
+                    <!--<p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2023/06/Bahaar-at-Nanded-City-P52100049984-.png" style="width: fit-content;" width="150" height="150"/></p>-->
+                    <!--<p class="text-center">Bahaar</p>-->
+                    <!--<p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : P52100049984</p>-->
+                    <!--<p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p>-->
+                        
+                    <!--</div>-->
+
+<!--                     <div class="col-md-4 col-xs-12 col-sm-4 text-center" style="padding-bottom:20px">
+
+                    <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2023/06/Janaranjani-D-Phase-II-at-Nanded-City-P52100047078-.png" style="width: fit-content;" width="150" height="150"/></p>
+                    <p class="text-center">Janaranjani</p>
+                    <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : P52100047078</p>
+                    <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p> -->
+                        <!-- <p class="cards"><img
+                                src="https://nandedcitypune.com/wp-content/uploads/2023/06/Janaranjani-D-Phase-II-at-Nanded-City-P52100047078-.png"
+                                width="150" height="150" /> </p>
+                        <p>Janaranjani - P52100047078</p> -->
+<!--                     </div> -->
+
+
+
+                    <!-- <div class="col-md-4 col-xs-12 col-sm-4 text-center" style="padding-bottom:20px">
+                    <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2023/06/Sur-at-Nanded-City-P52100032686.png" style="width: fit-content;" width="150" height="150"/></p>
+                    <p class="text-center">Sur</p>
+                    <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : P52100032686</p>
+                    <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p> -->
+
+
+
+
+                        <!-- <p class="cards"><img
+                                src="https://nandedcitypune.com/wp-content/uploads/2023/06/Sur-at-Nanded-City-P52100032686.png"
+                                width="150" height="150" /> </p>
+                        <p>Sur - P52100032686</p> -->
+                    <!-- </div> -->
+
+<!--                     <div class="col-md-4 col-xs-12 col-sm-4 text-center" style="padding-bottom:20px">
+
+                    <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2023/06/Dhanashree-at-Nanded-City-P52100002425.png" style="width: fit-content;" width="150" height="150"/></p>
+                    <p class="text-center">Dhanashree</p>
+                    <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : P52100002425</p>
+                    <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p> -->
+                        <!-- <p class="cards"><img
+                                src="https://nandedcitypune.com/wp-content/uploads/2023/06/Dhanashree-at-Nanded-City-P52100002425.png"
+                                width="150" height="150" /></p>
+                        <p>Dhanashree - P52100002425</p> -->
+<!--                     </div> -->
+
+                    <!-- <div class="col-md-3 col-xs-12 col-sm-6 text-center" style="padding-bottom:20px">
+
+                    <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2023/08/Melody-I_Rera.jpeg" style="width: fit-content;" width="150" height="150"/></p>
+                    <p class="text-center">Melody I</p>
+                    <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : P52100051948</p>
+                    <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p>
+                    </div>
+
+                    <div class="col-md-3 col-xs-12 col-sm-6 text-center" style="padding-bottom:20px">
+
+                    <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2023/08/Melody-II_Rera.jpeg" style="width: fit-content;" width="150" height="150"/></p>
+                    <p class="text-center">Melody II</p>
+                    <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : P52100051867</p>
+                    <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p>
+                    </div>
+
+					<div class="col-md-3 col-xs-12 col-sm-6 text-center" style="padding-bottom:20px">
+                        <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2025/03/img-aalaap-qr-code.png" style="width: fit-content;" width="150" height="150"/></p>
+                        <p class="text-center">Aalaap-I</p>
+                        <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : P52100055134</p>
+                        <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p>
+                    </div> -->
+
+					<div class="col-md-3 col-xs-12 col-sm-6 text-center" style="padding-bottom:20px">
+                        <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2026/07/harmony-rera.png" style="width: fit-content;" width="150" height="150"/></p>
+                        <p class="text-center">Harmony Apartments</p>
+                        <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : PR1260002502527</p>
+                        <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p>
+                    </div>
+
+					<div class="col-md-3 col-xs-12 col-sm-6 text-center" style="padding-bottom:20px">
+                        <p class="text-center"><img src="https://nandedcitypune.com/wp-content/uploads/2026/01/project-qr.jpeg" style="width: fit-content;" width="150" height="150"/></p>
+                        <p class="text-center">Saajgiri</p>
+                        <p class="text-center" style="font-size: 12px;"><img src="https://nandedcitypune.com/wp-content/themes/nandedcity/images/adr-logo.png"   style="width: 30px;"> MahaRERA registration number : PR1260002501621</p>
+                        <p class="text-center">For more details visit the website:<a href="https://maharera.maharashtra.gov.in/"> https://maharera.maharashtra.gov.in/</a></p>
+                    </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="foot-copy">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <p>© 2026 nandedcitypune.com. All rights reserved. Developed by <a
+                        href="https://www.tempestadvertising.com/" target="_blank" class="t-link"> Tempest
+                        Advertising</a></p>
+            </div>
+            <div class="col-md-4">
+                <p><a href="https://nandedcitypune.com/policies/" target="_blank" class="t-link">Policies</a> | <a
+                        href="https://nandedcitypune.com/reports/" target="_blank" class="t-link">Reports</a></p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</div>
+</div>
+</section>
+<!--<footer>
+<div class="container">
+<div class="row">
+<div class="col-lg-12" align="center">
+<p>&copy; 2016 Nanded City Pune All Rights Reserved. | Design & Developed by <a href="http://tempestadvertising.com/" target="_blank">Tempest Advertising</a></p>
+</div>
+</div>
+</div>
+</footer>-->
+<!-- <div class="enq" data-toggle="modal" data-target=".bs-example-modal-new">enquiry now</div>
+ -->
+<div id="feedback">
+    <div id="feedback-form" style="display: none;" class="col-xs-4 col-md-4 panel panel-default">
+        <div class="bs-example">
+            <div class="tab-content">
+                <div id="sectionA" class="tab-pane fade in active">
+                    <div class="modal-header">
+                        <h4 class="modal-title" id="myModalLabel">Drop an Enquiry</h4>
+                    </div>
+                    <div class="modal-body">
+
+
+
+                        <!--	<form action="#" name="dropanenquiry" id="dropanenquiry" method="post" class="wpcf7-form" novalidate="novalidate">-->
+
+
+                        <!--            <div class="form-group">-->
+
+                        <!--            <input type="text" name="name" id="fnames"  value="" size="40" class="form-control frm"  placeholder="Name">-->
+                        <!--            <span id="fnames-info" class="info"></span>-->
+                        <!--            </div>-->
+
+                        <!--         <div class="form-group">-->
+
+                        <!--         <input type="email" name="email" id="Emails" value="" size="40" class="form-control frm" placeholder="Email">-->
+                        <!--         <span id="Emails-info" class="info"></span>-->
+                        <!--          </div>-->
+
+                        <!--         <div class="form-group">-->
+
+                        <!--         <input type="tel" name="Phone" id="Phones" value="" size="40" maxlength="10" minlength="10" class="form-control frm" id="phone"  placeholder="Phone" autocomplete="off">-->
+                        <!--         <span id="Phones-info" class="info"></span>-->
+                        <!--         </div>-->
+
+
+                        <!--         <div class="form-group">-->
+
+                        <!--             <textarea name="Message" id="Messages" cols="10" rows="5" class="form-control frm" id="message" placeholder="Leave a message"></textarea>-->
+                        <!--             <span id="Messages-info" class="info"></span>-->
+                        <!--          </div>-->
+                        <!--         <div class="form-group">-->
+                        <!--             <input type="checkbox" id="consent" name="consent" value="Accepted"><span style="color:#fff"> I agree and authorise team to contact me. This will override the registry with DNC/NDNC</span><br>-->
+                        <!--             <span id="consent-info" class="info" style="position: initial;float:right;"></span>-->
+                        <!--          </div>-->
+
+                        <!--<div class="form-group">-->
+                        <!--</div>-->
+                        <!--<div class="form-group">-->
+
+                        <!--     <input type="hidden" name="utm_source"    value="">-->
+                        <!--              <input type="hidden" name="utm_medium"    value="">-->
+                        <!--              <input type="hidden" name="utm_campaign"  value="">-->
+                        <!--              <input type="hidden" name="utm_term"      value="">-->
+                        <!--              <input type="hidden" name="utm_content"   value="">-->
+                        <!--               <input type="hidden" name="website"   value="nandedcity">-->
+                        <!--           <input type="submit" value="Submit" class="wpcf7-form-control wpcf7-submit se-btn">-->
+                        <!--          </div>-->
+                        <!--          <div id="mail-status"></div>-->
+                        <!--          </form>-->
+
+
+
+
+                        
+<div class="wpcf7 no-js" id="wpcf7-f1290-o1" lang="en-US" dir="ltr" data-wpcf7-id="1290">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/#wpcf7-f1290-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="1290" /><input type="hidden" name="_wpcf7_version" value="6.1.7" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f1290-o1" /><input type="hidden" name="_wpcf7_container_post" value="0" /><input type="hidden" name="_wpcf7_posted_data_hash" value="" /><input type="hidden" name="_wpcf7_recaptcha_response" value="" />
+</fieldset>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required form-control frm" aria-required="true" aria-invalid="false" placeholder="Name" value="" type="text" name="Name" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-text wpcf7-validates-as-email form-control frm" aria-invalid="false" placeholder="Email" value="" type="email" name="Email" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Phone"><input size="40" maxlength="10" minlength="10" class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel form-control frm" id="phone" aria-required="true" aria-invalid="false" placeholder="Phone" value="" type="tel" name="Phone" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Message"><textarea cols="10" rows="5" maxlength="2000" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required form-control frm" id="message" aria-required="true" aria-invalid="false" placeholder="Leave a message" name="Message"></textarea></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><input class="wpcf7-form-control wpcf7-submit has-spinner se-btn" type="submit" value="Submit" />
+	</p>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+
+                                            </div>
+                </div>
+                <div id="sectionB" class="tab-pane fade">
+                    <h4 class="modal-title" id="myModalLabel">call me back</h4>
+                    <style>
+                    .consentcall span.wpcf7-list-item-label {
+                        font-weight: 400;
+                        color: #fff;
+                        font-size: 13px;
+                    }
+                    </style>
+                    <p>Just give us your contact number and you will receive a call from our representative:</p>
+                    
+<div class="wpcf7 no-js" id="wpcf7-f1290-o2" lang="en-US" dir="ltr" data-wpcf7-id="1290">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/#wpcf7-f1290-o2" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="1290" /><input type="hidden" name="_wpcf7_version" value="6.1.7" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f1290-o2" /><input type="hidden" name="_wpcf7_container_post" value="0" /><input type="hidden" name="_wpcf7_posted_data_hash" value="" /><input type="hidden" name="_wpcf7_recaptcha_response" value="" />
+</fieldset>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required form-control frm" aria-required="true" aria-invalid="false" placeholder="Name" value="" type="text" name="Name" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-text wpcf7-validates-as-email form-control frm" aria-invalid="false" placeholder="Email" value="" type="email" name="Email" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Phone"><input size="40" maxlength="10" minlength="10" class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel form-control frm" aria-required="true" aria-invalid="false" placeholder="Phone" value="" type="tel" name="Phone" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Message"><textarea cols="10" rows="5" maxlength="2000" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required form-control frm" aria-required="true" aria-invalid="false" placeholder="Leave a message" name="Message"></textarea></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><input class="wpcf7-form-control wpcf7-submit has-spinner se-btn" type="submit" value="Submit" />
+	</p>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+                </div>
+            </div>
+            <ul class="nav nav-tabs con-tabs">
+                <li class="active">
+                    <button data-toggle="tab" href="#sectionA"><i class="fa fa-comments" aria-hidden="true"></i>contact
+                        form</button>
+                </li>
+                <li><button data-toggle="tab" href="#sectionB"><i class="fa fa-phone" aria-hidden="true"></i>Call me
+                        back</button></li>
+            </ul>
+        </div>
+    </div>
+    <div id="feedback-tab">Drop an Enquiry<i class="fa fa-headphones" aria-hidden="true"></i></div>
+</div>
+<div class="sc-top scrollToTop"><a href="#"><i class="fa fa-arrow-up" aria-hidden="true"></i></a></div>
+
+<!--<a class="g-button" style="display: none;" href="https://g.page/r/CZI-F8CghWN2EAg/review" target="_blank">-->
+<!--  <img class="g-logo" src="https://riverviewcity.com/delete/gl-review.png">-->
+<!--  <p class="g-text">Write Us a Review</p>-->
+<!--</a>-->
+
+
+<!-- Modal HTML -->
+<!-- <div id="myVideoModal" class="modal fade">
+    <div class="modal-dialog modal-md">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                <h4 class="modal-title">YouTube Video</h4>
+            </div>
+            <div class="modal-body">
+                <iframe id="cartoonVideo" width="100%" height="315" src="//www.youtube.com/embed/eg7IiLGGxHo?autoplay=1" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</div> -->
+
+
+<!--rvc modal-->
+
+<div class="modal fade" id="rcmodalsp" tabindex="-1" role="dialog" aria-labelledby="rcmodalsp" aria-hidden="true">
+  <div class="modal-dialog md-middle-sz">
+    <div class="modal-content spcontentmodal">
+        <button type="button" class="closesprvc" data-dismiss="modal" aria-hidden="true">&times;</button>
+        <a href="https://www.youtube.com/watch?v=9G_bwuRJqIY" target="_blank">
+            <img src="https://nandedcitypune.com/wp-content/uploads/2026/12/mcg-28-years-popup.webp" class="img" width="100%">
+            </a>
+    </div>
+  </div>
+</div>
+
+<!--rvc modal end-->
+
+<div class="modal fade bs-example-modal-new" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel"
+    aria-hidden="true">
+
+    <div class="modal-dialog enq-modal">
+
+        <!-- Modal Content: begins -->
+        <div class="modal-content enq-con">
+
+            <!-- Modal Header -->
+            <div class="modal-header enq-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                        aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title en-tl" id="gridSystemModalLabel">Enquire Now</h4>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="modal-body enq-bdy">
+
+
+
+                <!--      <form action="#" name="Enquerinow" id="Enquerinow" method="post" class="wpcf7-form" novalidate="novalidate">-->
+
+
+                <!--            <div class="form-group">-->
+
+                <!--            <input type="text" name="name" id="fname"  value="" size="40" class="form-control frm"  placeholder="Name">-->
+                <!--            <span id="fname-info" class="info"></span>-->
+                <!--            </div>-->
+
+                <!--         <div class="form-group">-->
+
+                <!--         <input type="email" name="email" id="Email" value="" size="40" class="form-control frm" placeholder="Email">-->
+                <!--         <span id="Email-info" class="info"></span>-->
+                <!--          </div>-->
+
+                <!--         <div class="form-group">-->
+
+                <!--         <input type="tel" name="Phone" id="Phone" value="" size="40" maxlength="10" minlength="10" class="form-control frm" id="phone"  placeholder="Phone">-->
+                <!--         <span id="Phone-info" class="info"></span>-->
+                <!--         </div>-->
+                <!--         <div class="form-group">-->
+                <!--             <textarea name="Message" id="Message" cols="10" rows="5" class="form-control frm" id="message" placeholder="Leave a message"></textarea>-->
+                <!--             <span id="Message-info" class="info"></span>-->
+                <!--          </div>-->
+                <!--         <div class="form-group">-->
+                <!--             <input type="checkbox" id="consenteq" name="consenteq" value="Accepted"><span style="font-size:13px;"> I agree and authorise team to contact me. This will override the registry with DNC/NDNC</span><br>-->
+                <!--             <span id="consenteq-info" class="info" style="position: initial;float:right;color:#ff0000;"></span>-->
+                <!--          </div>          -->
+                <!--<div class="form-group">-->
+                <!--</div>-->
+                <!--<div class="form-group">-->
+
+                <!--     <input type="hidden" name="utm_source"    value="">-->
+                <!--              <input type="hidden" name="utm_medium"    value="">-->
+                <!--              <input type="hidden" name="utm_campaign"  value="">-->
+                <!--              <input type="hidden" name="utm_term"      value="">-->
+                <!--              <input type="hidden" name="utm_content"   value="">-->
+                <!--               <input type="hidden" name="website"   value="nandedcity">-->
+                <!--           <input type="submit" value="Submit" class="wpcf7-form-control wpcf7-submit se-btn">-->
+                <!--          </div>-->
+                <!--          <div id="mailone-status"></div>-->
+                <!--          </form>-->
+
+
+                
+<div class="wpcf7 no-js" id="wpcf7-f1290-o3" lang="en-US" dir="ltr" data-wpcf7-id="1290">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/#wpcf7-f1290-o3" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="1290" /><input type="hidden" name="_wpcf7_version" value="6.1.7" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f1290-o3" /><input type="hidden" name="_wpcf7_container_post" value="0" /><input type="hidden" name="_wpcf7_posted_data_hash" value="" /><input type="hidden" name="_wpcf7_recaptcha_response" value="" />
+</fieldset>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required form-control frm" aria-required="true" aria-invalid="false" placeholder="Name" value="" type="text" name="Name" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-text wpcf7-validates-as-email form-control frm" aria-invalid="false" placeholder="Email" value="" type="email" name="Email" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Phone"><input size="40" maxlength="10" minlength="10" class="wpcf7-form-control wpcf7-tel wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-tel form-control frm" aria-required="true" aria-invalid="false" placeholder="Phone" value="" type="tel" name="Phone" /></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><span class="wpcf7-form-control-wrap" data-name="Message"><textarea cols="10" rows="5" maxlength="2000" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required form-control frm" aria-required="true" aria-invalid="false" placeholder="Leave a message" name="Message"></textarea></span>
+	</p>
+</div>
+<div class="form-group">
+	<p><input class="wpcf7-form-control wpcf7-submit has-spinner se-btn" type="submit" value="Submit" />
+	</p>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+            </div>
+        </div>
+        <!-- Modal Content: ends -->
+
+    </div>
+
+</div>
+
+<div id="myButton"></div>
+
+<!-- jQuery -->
+<!-- Bootstrap Core JavaScript -->
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/jquery.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/bootstrap.min.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/owl.carousel.min.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/float-panel.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/main.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/feedback.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/scorll/jquery.easing.min.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/scorll/scrolling-nav.js"></script>
+<script src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/venom-button.min.js"></script>
+
+
+<script type="text/javascript">
+$('#myButton').venomButton({
+    phone: '9175811156',
+    message: "",
+    chatMessage: 'Hi there 👋<br><br>How can I help you?',
+    showPopup: true,
+    headerColor: '#079640',
+    buttonColor: '#079640',
+    avatar: './assets/avatar.jpg',
+    position: "left",
+    linkButton: false,
+    showOnIE: false,
+    nameClient: "Nanded City Pune",
+    headerTitle: 'Nanded City Pune',
+});
+</script>
+<script>
+
+jQuery(window).on('load', function () {
+    setTimeout(function () {
+        if (typeof jQuery.fn.modal === 'function') {
+            jQuery('#rcmodalsp').modal({
+                backdrop: true,
+                keyboard: true,
+                show: true
+            });
+        } else {
+            console.error('Bootstrap modal JS is not loaded.');
+        }
+    }, 500);
+});
+</script>
+<script>
+jQuery(window).on('load', function() {
+    jQuery('#myVideoModal').modal('show');
+});
+
+/* Get iframe src attribute value i.e. YouTube video url
+    and store it in a variable */
+var url = jQuery("#cartoonVideo").attr('src');
+
+/* Remove iframe src attribute on page load to
+prevent autoplay in background */
+jQuery("#cartoonVideo").attr('src', '');
+
+/* Assign the initially stored url back to the iframe src
+    attribute when modal is displayed */
+jQuery("#myVideoModal").on('shown.bs.modal', function() {
+    jQuery("#cartoonVideo").attr('src', url);
+});
+
+/* Assign empty url value to the iframe src attribute when
+modal hide, which stop the video playing */
+jQuery("#myVideoModal").on('hide.bs.modal', function() {
+    jQuery("#cartoonVideo").attr('src', '');
+});
+</script>
+
+
+
+<script type="text/javascript">
+$('.tile')
+    // tile mouse actions
+    .on('mouseover', function() {
+        $(this).children('.photo').css({
+            'transform': 'scale(' + $(this).attr('data-scale') + ')'
+        });
+    })
+    .on('mouseout', function() {
+        $(this).children('.photo').css({
+            'transform': 'scale(1)'
+        });
+    })
+    .on('mousemove', function(e) {
+        $(this).children('.photo').css({
+            'transform-origin': ((e.pageX - $(this).offset().left) / $(this).width()) * 100 + '% ' + ((e
+                .pageY - $(this).offset().top) / $(this).height()) * 100 + '%'
+        });
+    })
+    // tiles set up
+    .each(function() {
+        $(this)
+            // add a photo container
+            .append('<div class="photo"></div>')
+            // some text just to show zoom level on current item in this example
+            .append('<div class="txt"><div class="x">' + $(this).attr('data-scale') +
+                'x</div>ZOOM ON<br>HOVER</div>')
+            // set up a background image for each tile based on data-image attribute
+            .children('.photo').css({
+                'background-image': 'url(' + $(this).attr('data-image') + ')'
+            });
+    })
+</script>
+<!-- Script to Activate the Carousel -->
+<script>
+$('.carousel').carousel({
+    interval: 5000, //changes the speed
+    pause: "false"
+})
+$(document).ready(function() {
+    //FANCYBOX
+    //https://github.com/fancyapps/fancyBox
+});
+</script>
+<script type="text/javascript">
+// When the window has finished loading create our google map below
+$(function() {
+    $(".dropdown").hover(
+        function() {
+            $('.dropdown-menu', this).stop(true, true).fadeIn("fast");
+            $(this).toggleClass('open');
+            $('b', this).toggleClass("caret caret-up");
+        },
+        function() {
+            $('.dropdown-menu', this).stop(true, true).fadeOut("fast");
+            $(this).toggleClass('open');
+            $('b', this).toggleClass("caret caret-up");
+        });
+});
+</script>
+<script type="text/javascript">
+$(document).ready(function() {
+    $('.maps2').click(function() {
+        $('.maps2 #map').css("pointer-events", "auto");
+    });
+    $(".maps2").mouseleave(function() {
+        $('.maps2 #map').css("pointer-events", "none");
+    });
+});
+</script>
+
+<script type="text/javascript">
+//=============== news-slider ==============
+$(document).ready(function() {
+    $("#news-slider").owlCarousel({
+        items: 3,
+        itemsDesktop: [1199, 3],
+        itemsDesktopSmall: [980, 3],
+        itemsMobile: [700, 2],
+        pagination: false,
+        navigation: true,
+        navigationText: ["", ""],
+        autoPlay: true
+    });
+});
+
+//----main-slider----//
+$(document).ready(function() {
+    $("#slider").owlCarousel({
+        items: 1,
+        itemsDesktop: [1199, 1],
+        itemsDesktopSmall: [980, 1],
+        itemsTablet: [768, 1],
+        itemsTabletSmall: false,
+        itemsMobile: [479, 1],
+        pagination: false,
+        navigation: true,
+        navigationText: ['<i class="fa fa-long-arrow-left"></i>',
+            '<i class="fa fa-long-arrow-right"></i>'
+        ],
+        autoPlay: true,
+        autoplayTimeout: 0,
+        autoplaySpeed: 1000,
+        autoplayHoverPause: false
+    });
+});
+</script>
+<script type="text/javascript">
+//=============== news-slider ==============
+$(document).ready(function() {
+    $("#symphony-park").owlCarousel({
+        items: 2,
+        itemsDesktop: [1199, 2],
+        itemsDesktopSmall: [980, 2],
+        itemsMobile: [700, 1],
+        pagination: false,
+        navigation: true,
+        autoPlay: true,
+        navigationText: ["", ""],
+    });
+});
+</script>
+<script type="text/javascript">
+$(function() {
+    $('.nav a').on('click', function() {
+        if ($('.navbar-toggle').css('display') != 'none') {
+            $(".navbar-toggle").trigger("click");
+        }
+    });
+});
+</script>
+<script type="text/javascript">
+//Check to see if the window is top if not then display button
+$(window).scroll(function() {
+    if ($(this).scrollTop() > 100) {
+        $('.scrollToTop').fadeIn();
+    } else {
+        $('.scrollToTop').fadeOut();
+    }
+});
+//Click event to scroll to top
+$('.scrollToTop').click(function() {
+    $('html, body').animate({
+        scrollTop: 0
+    }, 800);
+    return false;
+});
+</script>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/nandedcity\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		
+		<script>
+			document.addEventListener( 'wpcf7mailsent', function( event ) {
+				if ( 1671 == event.detail.contactFormId ){
+					jQuery('body').append('<a id="cf7fd-attachment-link" href="https://nandedcitypune.com/wp-content/uploads/2023/08/Bageshree-and-Kalashree_E-Brochure_Final.pdf" download="KB Brochure"></a>');
+					jQuery('#cf7fd-attachment-link')[0].click();
+
+					setTimeout(function(){
+						jQuery('#cf7fd-attachment-link').remove();
+					},2000);
+				}
+
+
+			}, false );
+		</script>
+
+
+
+
+
+
+		<script type="text/javascript">
+document.addEventListener( 'wpcf7mailsent', function( event ) {
+   if ( '120' == event.detail.contactFormId ) { //if the form if equals #101
+      location = ' http://nandedcitypune.com/thank-you/';
+    } 
+	 if ( '262' == event.detail.contactFormId ) { //if the form if equals #101
+      location = ' http://nandedcitypune.com/thank-you/';
+    } 
+	
+	
+	
+	 
+	
+	
+	
+	
+}, false );
+</script>
+
+<link rel='stylesheet' id='sip-style-css' href='https://nandedcitypune.com/wp-content/plugins/image-point/css/style.css?ver=1.0.2' type='text/css' media='all' />
+<script type="text/javascript" src="https://nandedcitypune.com/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7" id="swv-js"></script>
+<script type="text/javascript" id="contact-form-7-js-before">
+/* <![CDATA[ */
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/nandedcitypune.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7" id="contact-form-7-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/skip-link-focus-fix.js?ver=20141010" id="twentyfifteen-skip-link-focus-fix-js"></script>
+<script type="text/javascript" id="twentyfifteen-script-js-extra">
+/* <![CDATA[ */
+var screenReaderText = {"expand":"<span class=\"screen-reader-text\">expand child menu<\/span>","collapse":"<span class=\"screen-reader-text\">collapse child menu<\/span>"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/themes/nandedcity/js/functions.js?ver=20150330" id="twentyfifteen-script-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/vendor/purify.min.js?ver=6.8.13" id="fancybox-purify-js"></script>
+<script type="text/javascript" id="jquery-fancybox-js-extra">
+/* <![CDATA[ */
+var efb_i18n = {"close":"Close","next":"Next","prev":"Previous","startSlideshow":"Start slideshow","toggleSize":"Toggle size"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/fancybox/1.3.28/jquery.fancybox.min.js?ver=6.8.13" id="jquery-fancybox-js"></script>
+<script type="text/javascript" id="jquery-fancybox-js-after">
+/* <![CDATA[ */
+var fb_timeout, fb_opts={'autoScale':true,'showCloseButton':true,'width':0,'height':0,'margin':20,'pixelRatio':'false','padding':0,'centerOnScroll':true,'enableEscapeButton':true,'speedIn':0,'speedOut':0,'overlayShow':true,'hideOnOverlayClick':true,'overlayColor':'#000','overlayOpacity':0.6,'minViewportWidth':320,'minVpHeight':320,'disableCoreLightbox':'true','enableBlockControls':'true','fancybox_openBlockControls':'true' };
+if(typeof easy_fancybox_handler==='undefined'){
+var easy_fancybox_handler=function(){
+jQuery([".nolightbox","a.wp-block-file__button","a.pin-it-button","a[href*='pinterest.com\/pin\/create']","a[href*='facebook.com\/share']","a[href*='twitter.com\/share']"].join(',')).addClass('nofancybox');
+jQuery('a.fancybox-close').on('click',function(e){e.preventDefault();jQuery.fancybox.close()});
+/* IMG */
+						var unlinkedImageBlocks=jQuery(".wp-block-image > img:not(.nofancybox,figure.nofancybox>img)");
+						unlinkedImageBlocks.wrap(function() {
+							var href = jQuery( this ).attr( "src" );
+							return jQuery( "<a></a>" ).attr( "href", href );
+						});
+var fb_IMG_select=jQuery('a[href*=".jpg" i]:not(.nofancybox,li.nofancybox>a,figure.nofancybox>a),area[href*=".jpg" i]:not(.nofancybox),a[href*=".jpeg" i]:not(.nofancybox,li.nofancybox>a,figure.nofancybox>a),area[href*=".jpeg" i]:not(.nofancybox),a[href*=".png" i]:not(.nofancybox,li.nofancybox>a,figure.nofancybox>a),area[href*=".png" i]:not(.nofancybox),a[href*=".webp" i]:not(.nofancybox,li.nofancybox>a,figure.nofancybox>a),area[href*=".webp" i]:not(.nofancybox)');
+fb_IMG_select.addClass('fancybox image');
+jQuery('a.fancybox,area.fancybox,.fancybox>a').each(function(){jQuery(this).fancybox(jQuery.extend({},fb_opts,{'type':'image','transition':'elastic','transitionIn':'elastic','easingIn':'linear','transitionOut':'elastic','easingOut':'linear','opacity':false,'hideOnContentClick':false,'titleShow':true,'titlePosition':'over','titleFromAlt':true,'showNavArrows':true,'enableKeyboardNav':true,'cyclic':true,'mouseWheel':'true','changeSpeed':0,'changeFade':0}))});
+/* YouTube */
+jQuery('a[href*="youtu.be/" i],area[href*="youtu.be/" i],a[href*="youtube.com/" i],area[href*="youtube.com/" i]' ).filter(function(){return this.href.match(/\/(?:youtu\.be|watch\?|embed\/)/);}).not('.nofancybox,li.nofancybox>a').addClass('fancybox-youtube');
+jQuery('a.fancybox-youtube,area.fancybox-youtube,.fancybox-youtube>a').each(function(){jQuery(this).fancybox(jQuery.extend({},fb_opts,{'type':'iframe','width':640,'height':360,'padding':0,'keepRatio':1,'aspectRatio':1,'titleShow':false,'titlePosition':'float','titleFromAlt':true,'onStart':function(a,i,o){var splitOn=a[i].href.indexOf("?");var urlParms=(splitOn>-1)?a[i].href.substring(splitOn):"";o.allowfullscreen=(urlParms.indexOf("fs=0")>-1)?false:true;o.href=a[i].href.replace(/https?:\/\/(?:www\.)?youtu(?:\.be\/([^\?]+)\??|be\.com\/watch\?(.*(?=v=))v=([^&]+))(.*)/gi,"https://www.youtube.com/embed/$1$3?$2$4&autoplay=1");}}))});
+};};
+jQuery(easy_fancybox_handler);jQuery(document).on('post-load',easy_fancybox_handler);
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/vendor/jquery.easing.min.js?ver=1.4.1" id="jquery-easing-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/easy-fancybox/vendor/jquery.mousewheel.min.js?ver=3.1.13" id="jquery-mousewheel-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.13.3" id="jquery-ui-datepicker-js"></script>
+<script type="text/javascript" id="jquery-ui-datepicker-js-after">
+/* <![CDATA[ */
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"MM d, yy","firstDay":1,"isRTL":false});});
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/contact-form-7/includes/js/html5-fallback.js?ver=6.1.7" id="contact-form-7-html5-fallback-js"></script>
+<script type="text/javascript" src="https://www.google.com/recaptcha/api.js?render=6LfZU6gZAAAAAKfrU6Co3xkyhAglqyNMdNSpyua9&amp;ver=3.0" id="google-recaptcha-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" id="wp-polyfill-js"></script>
+<script type="text/javascript" id="wpcf7-recaptcha-js-before">
+/* <![CDATA[ */
+var wpcf7_recaptcha = {
+    "sitekey": "6LfZU6gZAAAAAKfrU6Co3xkyhAglqyNMdNSpyua9",
+    "actions": {
+        "homepage": "homepage",
+        "contactform": "contactform"
+    }
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=6.1.7" id="wpcf7-recaptcha-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/wp-social-sharing/static/socialshare.js?ver=1.6" id="wp-social-sharing-js"></script>
+<script type="text/javascript" src="https://nandedcitypune.com/wp-content/plugins/image-point/js/script.js?ver=1.0.2" id="sip-script-js"></script>
+<!-- Google Code for Nanded_City_Conversion Conversion Page -->
+<script type="text/javascript">
+/* <![CDATA[ */
+var google_conversion_id = 821772118;
+var google_conversion_label = "hXkICJG8rnsQ1v7shwM";
+var google_remarketing_only = false;
+/* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+    <div style="display:inline;">
+        <img height="1" width="1" style="border-style:none;" alt=""
+            src="//www.googleadservices.com/pagead/conversion/821772118/?label=hXkICJG8rnsQ1v7shwM&amp;guid=ON&amp;script=0" />
+    </div>
+</noscript>
+<!-- Google Code for Remarketing Tag -->
+<!--------------------------------------------------
+Remarketing tags may not be associated with personally identifiable information or placed on pages related to sensitive categories. See more information and instructions on how to setup the tag on: http://google.com/ads/remarketingsetup
+--------------------------------------------------->
+<script type="text/javascript">
+/* <![CDATA[ */
+var google_conversion_id = 821772118;
+var google_custom_params = window.google_tag_params;
+var google_remarketing_only = true;
+/* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+    <div style="display:inline;">
+        <img height="1" width="1" style="border-style:none;" alt=""
+            src="//googleads.g.doubleclick.net/pagead/viewthroughconversion/821772118/?guid=ON&amp;script=0" />
+    </div>
+</noscript>
+<script>
+$(document).ready(function(e) {
+    $("#Enquerinow").on('submit', (function(e) {
+        e.preventDefault();
+
+        var valid;
+        valid = validateContact();
+
+        if (valid) {
+            var form = $('#Enquerinow')[0];
+            $.ajax({
+                url: "https://nandedcitypune.com/enquiry/enquirydata.php",
+                type: "POST",
+                data: new FormData(form),
+                contentType: false,
+                cache: false,
+                processData: false,
+                success: function(data) {
+
+                    $("#mailone-status").html(data);
+
+
+                },
+                error: function() {}
+
+            });
+        }
+    }));
+
+    function validateContact() {
+
+        var valid = true;
+
+        $(".demoInputBox").css('background-color', '');
+        $(".info").html('');
+
+        if (!$("#fname").val()) {
+            $("#fname-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#fname").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+
+
+        if (!$("#Phone").val()) {
+            $("#Phone-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#Phone").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+
+        if (!$("#Phone").val().match(/^\d{10}$/)) {
+            $("#Phone-info").html("<i class='fa fa-exclamation-circle'></i> Invalid");
+            $("#Phone").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+
+        if (!$("#Email").val()) {
+            $("#EmailEmail-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#Email").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+        if (!$("#Email").val().match(
+                /^\s*(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))\s*$/
+            )) {
+            $("#Email-info").html("<i class='fa fa-exclamation-circle'></i> Invalid");
+            $("#Email").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+        if (!$("textarea#Message").val()) {
+            $("#Message-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#Message").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+        if (!$('#consenteq').prop('checked')) {
+            var chkmsg = "<i class='fa fa-exclamation-circle'></i> Accept to Submit";
+            $("#consenteq-info").html(chkmsg);
+            //$("#consent").css('background-color','#FFFFDF');
+            valid = false;
+        }
+
+        if (!valid) {
+            $("#allrroer-info").html(
+                "<i class='fa fa-exclamation-circle'></i> One or more fields have an error. Please check and try again."
+            );
+        }
+
+        return valid;
+    }
+
+});
+</script>
+
+
+
+
+<script>
+$(document).ready(function(e) {
+    $("#dropanenquiry").on('submit', (function(e) {
+        e.preventDefault();
+
+        var valid;
+        valid = validateContact();
+
+        if (valid) {
+            $("#loader-icon").show();
+            var form = $('#dropanenquiry')[0];
+            $.ajax({
+                url: "https://nandedcitypune.com/enquiry/enquirydata.php",
+                type: "POST",
+                data: new FormData(form),
+                contentType: false,
+                cache: false,
+                processData: false,
+                success: function(data) {
+
+                    $("#mail-status").html(data);
+
+
+                },
+                error: function() {}
+
+            });
+        }
+    }));
+
+    function validateContact() {
+
+        var valid = true;
+
+        $(".demoInputBox").css('background-color', '');
+        $(".info").html('');
+
+        if (!$("#fnames").val()) {
+            $("#fnames-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#fnames").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+        if (!$('#consent').prop('checked')) {
+            var chkmsg = "<i class='fa fa-exclamation-circle'></i> Accept to Submit";
+            $("#consent-info").html(chkmsg);
+            //$("#consent").css('background-color','#FFFFDF');
+            valid = false;
+        }
+
+        //if (!($('#consent').prop('checked')))
+        //       {
+        //            errorMessage += " You should be married if you want to apply for this job.<br/>";
+        //           errorCounter++;
+        //       }
+
+
+        if (!$("#Phones").val()) {
+            $("#Phones-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#Phones").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+
+        if (!$("#Phones").val().match(/^\d{10}$/)) {
+            $("#Phones-info").html("<i class='fa fa-exclamation-circle'></i> Invalid");
+            $("#Phones").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+
+        if (!$("#Emails").val()) {
+            $("#EmailEmails-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#Emails").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+        if (!$("#Emails").val().match(
+                /^\s*(([^<>()[\]\\.,;:\s@\"]+(\.[^<>()[\]\\.,;:\s@\"]+)*)|(\".+\"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))\s*$/
+            )) {
+            $("#Emails-info").html("<i class='fa fa-exclamation-circle'></i> Invalid");
+            $("#Emails").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+        if (!$("textarea#Messages").val()) {
+            $("#Messages-info").html("<i class='fa fa-exclamation-circle'></i> Required");
+            $("#Messages").css('background-color', '#FFFFDF');
+            valid = false;
+        }
+
+
+        if (!valid) {
+            $("#allrroer-info").html(
+                "<i class='fa fa-exclamation-circle'></i> One or more fields have an error. Please check and try again."
+            );
+        }
+
+        return valid;
+    }
+
+});
+</script>
+
+
+
+<script type="text/javascript">
+$(document).ready(function() {
+    $("#myclosev").click(function() {
+        $('#youtube-player').attr('src', "");
+        $('in').hide();
+
+    });
+});
+</script>
+<style>
+    .info-center{
+        display: flex;
+        justify-content: space-evenly;
+    }
+    @media (max-width: 768px) {
+        .info-center{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+#loader-icon {
+    background: rgb(243 206 206 / 80%);
+    display: none;
+    height: 100%;
+    position: fixed;
+    width: 100%;
+    z-index: 9999;
+}
+
+#loader-icon img {
+    left: 50%;
+    margin-left: -200px;
+    margin-top: 22px;
+    position: absolute;
+    top: 20%;
+}
+</style>
+
+<script type="text/javascript">
+_linkedin_partner_id = "3693972";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script>
+<script type="text/javascript">
+(function(l) {
+    if (!l) {
+        window.lintrk = function(a, b) {
+            window.lintrk.q.push([a, b])
+        };
+        window.lintrk.q = []
+    }
+    var s = document.getElementsByTagName("script")[0];
+    var b = document.createElement("script");
+    b.type = "text/javascript";
+    b.async = true;
+    b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+    s.parentNode.insertBefore(b, s);
+})(window.lintrk);
+</script>
+<noscript>
+    <img height="1" width="1" style="display:none;" alt=""
+        src="https://px.ads.linkedin.com/collect/?pid=3693972&fmt=gif" />
+</noscript>
+</body>
+
+</html>

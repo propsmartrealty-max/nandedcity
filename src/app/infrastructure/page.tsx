@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     type: 'article',
     images: [
       {
-        url: 'https://nandedcitypune.com/aalaap/assets/img/img-hero-banner-02.jpg',
+        url: '/images/clusters/img-hero-banner-02.jpg',
         width: 1200,
         height: 630,
         alt: 'Nanded City Township Pune Infrastructure Master Plan'
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Nanded City Pune Infrastructure | 700-Acre Integrated Township Facilities',
     description: 'Complete breakdown of Nanded City civic infrastructure: WTP, STP, MSEB power, ICSE schools, roads, security & sports amenities.',
-    images: ['https://nandedcitypune.com/aalaap/assets/img/img-hero-banner-02.jpg']
+    images: ['/images/clusters/img-hero-banner-02.jpg']
   }
 };
 

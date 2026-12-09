@@ -285,23 +285,23 @@ export default function ProjectsPage() {
               <h3 style={{ fontSize: '1.05rem', fontWeight: '700', color: '#0f172a', marginBottom: '14px' }}>🏡 Specific Inventory Collections</h3>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
                 <li>
-                  <Link href="/lp/resale-flats/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
+                  <Link href="/resale-rental-guide/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
                     → Verified Resale Flats in Nanded City (2 & 3 BHK)
                   </Link>
                 </li>
                 <li>
-                  <Link href="/lp/ready-to-move/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
+                  <Link href="/cluster/asawari/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
                     → Ready to Move Flats with Immediate OC & Possession
                   </Link>
                 </li>
                 <li>
-                  <Link href="/lp/luxury-apartments/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
+                  <Link href="/cluster/harmony/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
                     → Luxury 3.5 & 4.5 BHK Apartments (Harmony & Saajgiri)
                   </Link>
                 </li>
                 <li>
-                  <Link href="/lp/budget-flats/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
-                    → Budget 2 BHK Flats Under ₹75 Lakhs
+                  <Link href="/cluster/pancham/" style={{ color: '#2563eb', textDecoration: 'none', fontWeight: '600', fontSize: '0.92rem' }}>
+                    → Budget 2 BHK Flats & Smart Homes (Pancham & Bageshree)
                   </Link>
                 </li>
               </ul>

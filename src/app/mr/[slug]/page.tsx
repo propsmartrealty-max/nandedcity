@@ -99,7 +99,7 @@ const mrData: Record<string, MarathiData> = {
     sub: 'सिंहगड रोड वरील आगामी अल्ट्रा-प्रीमियम टॉवर्स. महारेरा नोंदणी क्रमांक: PR1260002501621.',
     bhk: '3 BHK High-Rise',
     clusterName: 'Saajgiri',
-    heroImg: 'https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp',
+    heroImg: '/images/clusters/saajgiri-ncp-banner-img-01.webp',
     bullets: [
       '१,०५० ते १,२५० चौ. फूट भव्य कार्पेट क्षेत्र',
       'सह्याद्रीच्या डोंगररांगांचे निसर्गरम्य दृश्य',
@@ -147,7 +147,7 @@ const mrData: Record<string, MarathiData> = {
     sub: 'स्वतःचा स्वतंत्र बंगला बांधण्यासाठी ७०० एकर टाऊनशिपमधील सर्वोत्तम एन.ए. प्लॉट्स.',
     bhk: 'Branded NA Bungalow Plots',
     clusterName: 'Melody',
-    heroImg: 'https://nandedcitypune.com/melody/assets/img/Melody%20Big%20League%20Living_Home.webp',
+    heroImg: '/images/clusters/melody-big-league-living_home.webp',
     bullets: [
       '२,४०० चौ. फुटांपासून भव्य एन.ए. प्लॉट्स',
       'रस्त्यांचे डांबरीकरण, पाणी, वीज व सुरक्षा व्यवस्था पूर्ण',

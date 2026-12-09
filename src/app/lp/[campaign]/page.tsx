@@ -64,7 +64,7 @@ const campaignData: Record<string, CampaignInfo> = {
     sub: 'MahaRERA Registered | ₹78 Lakh Onwards | 700-Acre Township',
     bhk: '2 BHK',
     clusterName: 'Aalaap',
-    heroImg: 'https://nandedcitypune.com/aalaap/assets/img/img-hero-banner-02.jpg',
+    heroImg: '/images/clusters/img-hero-banner-02.jpg',
     bullets: ['Spacious 720-1280 sq.ft Carpet Area', '0% Brokerage - Direct Developer Sale', 'Exclusive Pre-Launch Pricing Valid Today'],
   },
   '3-bhk-luxury': {
@@ -72,7 +72,7 @@ const campaignData: Record<string, CampaignInfo> = {
     sub: 'Premium Township Signature Living | ₹1.45 Cr Onwards',
     bhk: '3 BHK',
     clusterName: 'Saajgiri',
-    heroImg: 'https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp',
+    heroImg: '/images/clusters/saajgiri-ncp-banner-img-01.webp',
     bullets: ['Panoramic Sahyadri Hill Views', 'High Floor Exclusive Availability', 'MahaRERA Verified Project Status'],
   },
   'na-bungalow-plots': {
@@ -80,7 +80,7 @@ const campaignData: Record<string, CampaignInfo> = {
     sub: 'Gated Township Estate | Build Your Own Villa | ROI Growth',
     bhk: 'Plots',
     clusterName: 'Melody I',
-    heroImg: 'https://nandedcitypune.com/wp-content/uploads/2023/08/Melody-I_Rera.jpeg',
+    heroImg: '/images/clusters/melody-i_rera.jpeg',
     bullets: ['High Appreciation Plots Sinhagad Road', 'Premium Infrastructure & Road Access', '2,400 sq. ft. Onwards Plot Area Configurations'],
   },
   'resale-flats': {

@@ -50,7 +50,7 @@ const marathiPortals = [
     desc: 'नांदेड सिटीचा सर्वात आधुनिक आणि भव्य ३ बीएचके प्रकल्प. महारेरा नोंदणी क्रमांक: PR1260002501621.',
     price: '₹१.४५ कोटी onwards',
     badge: 'नवीन लाँच',
-    img: 'https://nandedcitypune.com/wp-content/uploads/2026/02/saajgiri-ncp-banner-img-01.webp'
+    img: '/images/clusters/saajgiri-ncp-banner-img-01.webp'
   },
   {
     slug: 'harmony',
@@ -58,7 +58,7 @@ const marathiPortals = [
     desc: 'अल्ट्रा-प्रीमियम लक्झरी निवासस्थाने. मर्यादित युनिट्स, खाजगी लॉबी आणि जागतिक दर्जाच्या सोयी.',
     price: '₹१.९५ कोटी onwards',
     badge: 'अल्ट्रा लक्झरी',
-    img: 'https://nandedcitypune.com/wp-content/uploads/2026/02/harmony-ncp-banner-img-01.webp'
+    img: '/images/clusters/harmony-ncp-banner-img-01.webp'
   },
   {
     slug: 'resale-flats',

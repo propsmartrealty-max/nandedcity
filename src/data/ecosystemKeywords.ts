@@ -32,13 +32,13 @@ export const ECOSYSTEM_KEYWORD_TAXONOMY: KeywordCategoryGroup[] = [
     name: "Configurations & Typologies",
     description: "Verified 1, 2, 2.5, 3, 3.5, 4.5 BHK residences, layouts, ready possession and plots",
     keywords: [
-      { label: "2 BHK Modern Flats Portfolio", href: "/lp/2-bhk-flats/", category: "configurations", searchIntent: "commercial" },
-      { label: "3 BHK Luxury High-Rise Residences", href: "/lp/3-bhk-luxury/", category: "configurations", searchIntent: "commercial" },
-      { label: "3.5 & 4.5 BHK Palatial Skyline Homes", href: "/lp/luxury-apartments/", category: "configurations", searchIntent: "commercial" },
-      { label: "Compact & Budget 1 & 2 BHK Flats", href: "/lp/budget-flats/", category: "configurations", searchIntent: "commercial" },
-      { label: "Ready Possession Flats Directory", href: "/lp/ready-to-move/", category: "configurations", searchIntent: "transactional" },
-      { label: "Verified Resale Flats in Nanded City", href: "/lp/resale-flats/", category: "configurations", searchIntent: "transactional" },
-      { label: "Branded NA Bungalow & Villa Plots", href: "/lp/na-bungalow-plots/", category: "configurations", searchIntent: "commercial" },
+      { label: "2 BHK Modern Flats Portfolio (Aalaap-I)", href: "/cluster/aalaap-1/", category: "configurations", searchIntent: "commercial" },
+      { label: "3 BHK Luxury High-Rise Residences (Saajgiri)", href: "/cluster/saajgiri/", category: "configurations", searchIntent: "commercial" },
+      { label: "3.5 & 4.5 BHK Palatial Skyline Homes (Harmony)", href: "/cluster/harmony/", category: "configurations", searchIntent: "commercial" },
+      { label: "Compact & Budget 1 & 2 BHK Flats (Pancham)", href: "/cluster/pancham/", category: "configurations", searchIntent: "commercial" },
+      { label: "Ready Possession Flats Directory (Asawari)", href: "/cluster/asawari/", category: "configurations", searchIntent: "transactional" },
+      { label: "Verified Resale Flats in Nanded City", href: "/resale-rental-guide/", category: "configurations", searchIntent: "transactional" },
+      { label: "Branded NA Bungalow & Villa Plots (Melody)", href: "/cluster/melody-1/", category: "configurations", searchIntent: "commercial" },
       { label: "Floor Plans 2, 3 & 4.5 BHK PDF", href: "/floor-plans/", category: "configurations", searchIntent: "informational" }
     ]
   },
@@ -95,7 +95,7 @@ export const ECOSYSTEM_KEYWORD_TAXONOMY: KeywordCategoryGroup[] = [
     name: "Connectivity & Localities",
     description: "Flyover corridors, arterial commute times, and neighboring Pune localities",
     keywords: [
-      { label: "Sinhagad Road Arterial Corridor", href: "/near/sinhagad-road/", category: "connectivity", searchIntent: "commercial" },
+      { label: "Sinhagad Road Arterial Corridor", href: "/connectivity/", category: "connectivity", searchIntent: "commercial" },
       { label: "Sinhagad Road Flyover Impact 2026", href: "/blog/sinhgad-road-flyover-impact-2026/", category: "connectivity", searchIntent: "informational" },
       { label: "Transit Network & Commute Timelines", href: "/connectivity/", category: "connectivity", searchIntent: "informational" },
       { label: "Nanded City to Kothrud (15 Mins Direct)", href: "/near/kothrud/", category: "connectivity", searchIntent: "informational" },
